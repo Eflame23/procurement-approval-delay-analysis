@@ -1,0 +1,913 @@
+event_id,request_id,department,category,stage,event_timestamp,status,remarks
+EVT-00001,PR-2026-0023,Library,IT Hardware,Purchase Request,2026-01-08 10:24:00,Submitted,Quotation attached
+EVT-00002,PR-2026-0023,Library,IT Hardware,Purchase Order,2026-01-09 16:44:13,Issued,Rate contract used
+EVT-00003,PR-2026-0080,Mechanical,Lab Equipment,Purchase Request,2026-01-09 17:50:00,Submitted,Three vendor quotes provided
+EVT-00004,PR-2026-0009,Electronics,Office Supplies,Purchase Request,2026-01-10 12:39:00,Submitted,Quotation attached
+EVT-00005,PR-2026-0100,Administration,Office Supplies,Purchase Request,2026-01-10 16:45:00,Submitted,Three vendor quotes provided
+EVT-00006,PR-2026-0100,Administration,Office Supplies,Purchase Order,,Issued,
+EVT-00007,PR-2026-0009,Electronics,Office Supplies,Approval,2026-01-13 07:33:39,Approved,Approved by HOD
+EVT-00008,PR-2026-0100,Administration,Office Supplies,Receipt,,Partially Received,
+EVT-00009,PR-2026-0110,CSE,Lab Equipment,Purchase Request,2026-01-16 17:58:00,Submitted,Urgent - lab semester start
+EVT-00010,PR-2026-0050,Electronics,Software & Licenses,Purchase Request,2026-01-19 14:46:00,Submitted,Urgent - lab semester start
+EVT-00011,PR-2026-0080,Mechanical,Lab Equipment,Approval,2026-01-20 16:40:32,Approved,Budget available
+EVT-00012,PR-2026-0023,Library,IT Hardware,Receipt,2026-01-21 03:54:55,Partially Received,Stock verified
+EVT-00013,PR-2026-0110,CSE,Lab Equipment,Approval,2026-01-21 15:52:43,Approved,
+EVT-00014,PR-2026-0080,Mechanical,Lab Equipment,Reopened,2026-01-22 10:09:32,Reopened,Sent back: quotation mismatch
+EVT-00015,PR-2026-0098,Electronics,IT Hardware,Purchase Request,2026-01-22 11:13:00,Submitted,Replacement of faulty unit
+EVT-00016,PR-2026-0050,Electronics,Software & Licenses,Approval,2026-01-22 11:14:44,Approved,Approved by Dean
+EVT-00017,PR-2026-0008,Library,Office Supplies,Purchase Request,2026-01-22 16:54:00,Submitted,Budget code verified
+EVT-00018,PR-2026-0110,CSE,Lab Equipment,Reopened,2026-01-23 06:57:35,Reopened,Audit query raised
+EVT-00019,PR-2026-0050,Electronics,Software & Licenses,Reopened,2026-01-24 06:35:17,Reopened,Budget head changed
+EVT-00020,PR-2026-0029,CSE,IT Hardware,Purchase Request,2026-01-24 14:14:00,Submitted,Replacement of faulty unit
+EVT-00021,PR-2026-0098,Electronics,IT Hardware,Approval,2026-01-25 13:09:06,Approved,
+EVT-00022,PR-2026-0161,Administration,Office Supplies,Purchase Request,2026-01-25 17:04:00,Submitted,Budget code verified
+EVT-00023,PR-2026-0161,Administration,Office Supplies,Approval,2026-01-26 01:51:45,Approved,Budget available
+EVT-00024,PR-2026-0029,CSE,IT Hardware,Approval,2026-01-26 02:12:57,Approved,Approved by HOD
+EVT-00025,PR-2026-0098,Electronics,IT Hardware,Reopened,2026-01-26 04:33:22,Reopened,Budget head changed
+EVT-00026,PR-2026-0023,Library,IT Hardware,Invoice,,Invoiced,Invoice submitted to accounts
+EVT-00027,PR-2026-0046,CSE,Software & Licenses,Purchase Request,2026-01-26 14:19:00,Submitted,Urgent - lab semester start
+EVT-00028,PR-2026-0161,Administration,Office Supplies,Purchase Order,2026-01-26 16:50:57,Issued,
+EVT-00029,PR-2026-0029,CSE,IT Hardware,Purchase Order,,Issued,PO sent to vendor
+EVT-00030,PR-2026-0154,CSE,Maintenance,Purchase Request,2026-01-27 15:11:00,Submitted,Quotation attached
+EVT-00031,PR-2026-0008,Library,Office Supplies,Receipt,2026-01-28 06:36:53,Received,Goods received at store
+EVT-00032,PR-2026-0161,Administration,Office Supplies,Receipt,2026-01-28 13:23:12,Received,Installed
+EVT-00033,PR-2026-0049,Electronics,Lab Equipment,Purchase Request,2026-01-28 15:32:00,Submitted,Three vendor quotes provided
+EVT-00034,PR-2026-0154,CSE,Maintenance,Approval,2026-01-29 02:27:51,Approved,
+EVT-00035,PR-2026-0110,CSE,Lab Equipment,Approval,2026-01-29 19:29:48,Approved,
+EVT-00036,PR-2026-0098,Electronics,IT Hardware,Approval,2026-01-29 22:43:28,Approved,
+EVT-00037,PR-2026-0046,CSE,Software & Licenses,Approval,2026-01-30 16:21:58,Approved,
+EVT-00038,PR-2026-0080,Mechanical,Lab Equipment,Approval,2026-01-31 01:40:03,Approved,Approved by HOD
+EVT-00039,PR-2026-0098,Electronics,IT Hardware,Purchase Order,2026-01-31 07:10:38,Issued,
+EVT-00040,PR-2026-0160,Electronics,Lab Equipment,Purchase Request,2026-01-31 09:18:00,Submitted,Budget code verified
+EVT-00041,PR-2026-0154,CSE,Maintenance,Purchase Order,2026-01-31 22:53:14,Issued,Vendor confirmed
+EVT-00042,PR-2026-0080,Mechanical,Lab Equipment,Reopened,,Reopened,Sent back: quotation mismatch
+EVT-00043,PR-2026-0049,Electronics,Lab Equipment,Approval,2026-02-02 04:11:32,Approved,Approved by HOD
+EVT-00044,PR-2026-0122,Library,IT Hardware,Purchase Request,2026-02-02 12:00:00,Submitted,Quotation attached
+EVT-00045,PR-2026-0110,CSE,Lab Equipment,Reopened,2026-02-02 21:27:40,Reopened,Vendor changed
+EVT-00046,PR-2026-0049,Electronics,Lab Equipment,Reopened,2026-02-03 00:49:42,Reopened,Vendor changed
+EVT-00047,PR-2026-0008,Library,Office Supplies,Invoice,2026-02-03 17:26:24,Invoiced,Invoice submitted to accounts
+EVT-00048,PR-2026-0122,Library,IT Hardware,Approval,2026-02-04 06:10:24,Reopened,Audit query raised
+EVT-00049,PR-2026-0110,CSE,Lab Equipment,Purchase Request,2026-02-04 18:10:32,Submitted,Three vendor quotes provided
+EVT-00050,PR-2026-0049,Electronics,Lab Equipment,Purchase Request,2026-02-06 01:01:26,Submitted,Replacement of faulty unit
+EVT-00051,PR-2026-0161,Administration,Office Supplies,Invoice,2026-02-06 01:15:13,Invoiced,Awaiting GST match
+EVT-00052,PR-2026-0002,CSE,Software & Licenses,Purchase Request,,Submitted,
+EVT-00053,PR-2026-0160,Electronics,Lab Equipment,Approval,2026-02-06 10:10:09,Approved,Budget available
+EVT-00054,PR-2026-0160,Electronics,Lab Equipment,Reopened,2026-02-06 21:53:10,Reopened,Vendor changed
+EVT-00055,PR-2026-0110,CSE,Lab Equipment,Approval,2026-02-07 10:12:56,Approved,Approved by Dean
+EVT-00056,PR-2026-0058,Library,Software & Licenses,Purchase Request,2026-02-07 15:47:00,Submitted,Quotation attached
+EVT-00057,PR-2026-0122,Library,IT Hardware,Approval,2026-02-07 16:36:00,Reopened,Audit query raised
+EVT-00058,PR-2026-0002,CSE,Software & Licenses,Approval,2026-02-07 17:41:48,Approved,Approved by HOD
+EVT-00059,PR-2026-0002,CSE,Software & Licenses,Purchase Order,,Issued,
+EVT-00060,PR-2026-0122,Library,IT Hardware,Purchase Request,2026-02-08 22:51:17,Submitted,Urgent - lab semester start
+EVT-00061,PR-2026-0160,Electronics,Lab Equipment,Purchase Request,2026-02-09 00:02:20,Submitted,Replacement of faulty unit
+EVT-00062,PR-2026-0002,CSE,Software & Licenses,Receipt,2026-02-09 11:53:20,Received,Stock verified
+EVT-00063,PR-2026-0097,CSE,Software & Licenses,Purchase Request,,Submitted,Replacement of faulty unit
+EVT-00064,PR-2026-0010,CSE,Software & Licenses,Purchase Request,2026-02-09 16:18:00,Submitted,
+EVT-00065,PR-2026-0154,CSE,Maintenance,Receipt,2026-02-10 01:34:21,Received,Stock verified
+EVT-00066,PR-2026-0050,Electronics,Software & Licenses,Approval,2026-02-10 15:12:26,Approved,Finance cleared
+EVT-00067,PR-2026-0122,Library,IT Hardware,Approval,2026-02-10 16:35:59,Approved,Budget available
+EVT-00068,PR-2026-0026,Administration,Office Supplies,Purchase Request,2026-02-10 17:18:00,Submitted,Quotation attached
+EVT-00069,PR-2026-0002,CSE,Software & Licenses,Invoice,2026-02-10 19:39:01,Invoiced,Payment processed
+EVT-00070,PR-2026-0122,Library,IT Hardware,Purchase Order,2026-02-11 06:30:23,Issued,Rate contract used
+EVT-00071,PR-2026-0010,CSE,Software & Licenses,Approval,2026-02-11 10:36:03,Approved,Approved by HOD
+EVT-00072,PR-2026-0154,CSE,Maintenance,Invoice,2026-02-11 12:38:47,Paid,Invoice submitted to accounts
+EVT-00073,PR-2026-0026,Administration,Office Supplies,Approval,2026-02-11 13:12:35,Approved,Finance cleared
+EVT-00074,PR-2026-0058,Library,Software & Licenses,Approval,2026-02-11 23:18:56,Approved,Budget available
+EVT-00075,PR-2026-0058,Library,Software & Licenses,Purchase Order,2026-02-12 07:44:38,Issued,GeM portal order
+EVT-00076,PR-2026-0097,CSE,Software & Licenses,Approval,2026-02-12 10:42:59,Approved,Approved by Dean
+EVT-00077,PR-2026-0050,Electronics,Software & Licenses,Purchase Order,2026-02-12 12:16:16,Issued,GeM portal order
+EVT-00078,PR-2026-0099,Administration,Office Supplies,Purchase Request,2026-02-12 13:18:00,Submitted,Budget code verified
+EVT-00079,PR-2026-0026,Administration,Office Supplies,Purchase Order,2026-02-12 20:12:53,Issued,
+EVT-00080,PR-2026-0058,Library,Software & Licenses,Receipt,2026-02-12 20:35:40,Partially Received,Installed
+EVT-00081,PR-2026-0099,Administration,Office Supplies,Approval,,Approved,Approved by Dean
+EVT-00082,PR-2026-0097,CSE,Software & Licenses,Receipt,2026-02-13 02:08:30,Received,Stock verified
+EVT-00083,PR-2026-0098,Electronics,IT Hardware,Receipt,2026-02-13 08:24:35,Partially Received,Goods received at store
+EVT-00084,PR-2026-0050,Electronics,Software & Licenses,Receipt,2026-02-13 09:16:36,Received,Installed
+EVT-00085,PR-2026-0029,CSE,IT Hardware,Receipt,2026-02-14 02:34:43,Received,Delivered to department
+EVT-00086,PR-2026-0010,CSE,Software & Licenses,Reopened,2026-02-14 16:07:31,Reopened,Audit query raised
+EVT-00087,PR-2026-0097,CSE,Software & Licenses,Invoice,2026-02-14 19:55:49,Invoiced,Invoice submitted to accounts
+EVT-00088,PR-2026-0030,Administration,Office Supplies,Purchase Request,2026-02-15 09:49:00,Submitted,Replacement of faulty unit
+EVT-00089,PR-2026-0010,CSE,Software & Licenses,Approval,2026-02-15 13:04:02,Approved,Approved by Dean
+EVT-00090,PR-2026-0105,Library,Software & Licenses,Purchase Request,2026-02-16 15:22:00,Submitted,Three vendor quotes provided
+EVT-00091,PR-2026-0050,Electronics,Software & Licenses,Invoice,2026-02-16 19:13:33,Paid,
+EVT-00092,PR-2026-0010,CSE,Software & Licenses,Reopened,2026-02-17 04:15:00,Reopened,Budget head changed
+EVT-00093,PR-2026-0105,Library,Software & Licenses,Approval,,Approved,Finance cleared
+EVT-00094,PR-2026-0061,Library,Office Supplies,Purchase Request,,Submitted,
+EVT-00095,PR-2026-0133,Mechanical,Lab Equipment,Purchase Request,2026-02-17 16:00:00,Submitted,
+EVT-00096,PR-2026-0105,Library,Software & Licenses,Purchase Order,2026-02-17 23:13:41,Issued,Rate contract used
+EVT-00097,PR-2026-0061,Library,Office Supplies,Approval,2026-02-18 05:32:46,Approved,Finance cleared
+EVT-00098,PR-2026-0080,Mechanical,Lab Equipment,Approval,2026-02-18 07:54:00,Approved,Approved by HOD
+EVT-00099,PR-2026-0159,Library,Office Supplies,Purchase Request,2026-02-18 17:19:00,Submitted,Three vendor quotes provided
+EVT-00100,PR-2026-0029,CSE,IT Hardware,Invoice,2026-02-18 17:57:25,Paid,Awaiting GST match
+EVT-00101,PR-2026-0058,Library,Software & Licenses,Invoice,2026-02-19 01:29:08,Paid,
+EVT-00102,PR-2026-0010,CSE,Software & Licenses,Approval,2026-02-19 02:01:30,Approved,Approved by Dean
+EVT-00103,PR-2026-0159,Library,Office Supplies,Approval,2026-02-19 04:48:27,Approved,Budget available
+EVT-00104,PR-2026-0105,Library,Software & Licenses,Receipt,,Received,Stock verified
+EVT-00105,PR-2026-0080,Mechanical,Lab Equipment,Purchase Order,2026-02-19 10:48:20,Issued,PO sent to vendor
+EVT-00106,PR-2026-0116,Library,IT Hardware,Purchase Request,2026-02-19 12:03:00,Submitted,Quotation attached
+EVT-00107,PR-2026-0049,Electronics,Lab Equipment,Approval,2026-02-19 13:00:53,Approved,
+EVT-00108,PR-2026-0010,CSE,Software & Licenses,Purchase Order,2026-02-19 22:33:05,Issued,
+EVT-00109,PR-2026-0159,Library,Office Supplies,Reopened,2026-02-20 04:45:13,Reopened,Audit query raised
+EVT-00110,PR-2026-0010,CSE,Software & Licenses,Receipt,2026-02-20 06:38:47,Partially Received,
+EVT-00111,PR-2026-0140,CSE,Software & Licenses,Purchase Request,2026-02-20 11:56:00,Submitted,Quotation attached
+EVT-00112,PR-2026-0049,Electronics,Lab Equipment,Purchase Order,2026-02-20 17:02:10,Issued,PO sent to vendor
+EVT-00113,PR-2026-0098,Electronics,IT Hardware,Invoice,2026-02-20 19:32:57,Invoiced,Payment processed
+EVT-00114,PR-2026-0159,Library,Office Supplies,Approval,2026-02-21 00:19:39,Approved,
+EVT-00115,PR-2026-0116,Library,IT Hardware,Approval,2026-02-21 03:02:07,Approved,Approved by HOD
+EVT-00116,PR-2026-0159,Library,Office Supplies,Reopened,2026-02-21 06:04:52,Reopened,Specs revised by user
+EVT-00117,PR-2026-0160,Electronics,Lab Equipment,Approval,2026-02-21 10:31:05,Approved,Finance cleared
+EVT-00118,PR-2026-0140,CSE,Software & Licenses,Approval,,Approved,Finance cleared
+EVT-00119,PR-2026-0144,Library,IT Hardware,Purchase Request,2026-02-21 14:56:00,Submitted,
+EVT-00120,PR-2026-0140,CSE,Software & Licenses,Purchase Order,,Issued,PO sent to vendor
+EVT-00121,PR-2026-0140,CSE,Software & Licenses,Receipt,,Received,Installed
+EVT-00122,PR-2026-0160,Electronics,Lab Equipment,Reopened,2026-02-22 15:09:20,Reopened,Audit query raised
+EVT-00123,PR-2026-0159,Library,Office Supplies,Purchase Request,2026-02-23 04:33:57,Submitted,Three vendor quotes provided
+EVT-00124,PR-2026-0109,Administration,Maintenance,Purchase Request,2026-02-23 10:46:00,Submitted,
+EVT-00125,PR-2026-0144,Library,IT Hardware,Approval,2026-02-23 22:15:14,Reopened,Audit query raised
+EVT-00126,PR-2026-0109,Administration,Maintenance,Approval,2026-02-24 03:29:29,Approved,
+EVT-00127,PR-2026-0140,CSE,Software & Licenses,Invoice,2026-02-24 04:09:51,Paid,Payment processed
+EVT-00128,PR-2026-0088,Administration,Office Supplies,Purchase Request,,Submitted,
+EVT-00129,PR-2026-0159,Library,Office Supplies,Approval,2026-02-24 14:22:14,Approved,
+EVT-00130,PR-2026-0059,Mechanical,IT Hardware,Purchase Request,2026-02-24 15:25:00,Submitted,Urgent - lab semester start
+EVT-00131,PR-2026-0012,CSE,Lab Equipment,Purchase Request,2026-02-24 16:52:00,Submitted,Budget code verified
+EVT-00132,PR-2026-0109,Administration,Maintenance,Purchase Order,2026-02-24 18:54:34,Issued,
+EVT-00133,PR-2026-0159,Library,Office Supplies,Purchase Order,,Issued,Vendor confirmed
+EVT-00134,PR-2026-0144,Library,IT Hardware,Approval,2026-02-26 05:01:01,Reopened,Audit query raised
+EVT-00135,PR-2026-0077,Mechanical,Maintenance,Purchase Request,2026-02-26 10:45:00,Submitted,Urgent - lab semester start
+EVT-00136,PR-2026-0060,Electronics,Lab Equipment,Purchase Request,2026-02-26 10:48:00,Submitted,Urgent - lab semester start
+EVT-00137,PR-2026-0122,Library,IT Hardware,Receipt,2026-02-27 03:54:32,Received,Stock verified
+EVT-00138,PR-2026-0144,Library,IT Hardware,Approval,,Approved,
+EVT-00139,PR-2026-0116,Library,IT Hardware,Receipt,2026-02-27 17:19:48,Received,Goods received at store
+EVT-00140,PR-2026-0060,Electronics,Lab Equipment,Approval,2026-02-28 03:41:51,Approved,Approved by Dean
+EVT-00141,PR-2026-0126,Library,IT Hardware,Purchase Request,2026-02-28 11:56:00,Submitted,Budget code verified
+EVT-00142,PR-2026-0126,Library,IT Hardware,Approval,,Approved,Approved by HOD
+EVT-00143,PR-2026-0056,Electronics,Lab Equipment,Purchase Request,2026-03-02 13:13:00,Submitted,
+EVT-00144,PR-2026-0160,Electronics,Lab Equipment,Approval,2026-03-02 15:10:26,Approved,
+EVT-00145,PR-2026-0159,Library,Office Supplies,Receipt,,Received,
+EVT-00146,PR-2026-0133,Mechanical,Lab Equipment,Approval,2026-03-02 18:18:47,Approved,
+EVT-00147,PR-2026-0080,Mechanical,Lab Equipment,Receipt,2026-03-02 19:04:19,Partially Received,Delivered to department
+EVT-00148,PR-2026-0105,Library,Software & Licenses,Invoice,,Invoiced,
+EVT-00149,PR-2026-0126,Library,IT Hardware,Purchase Order,2026-03-03 14:32:08,Issued,Vendor confirmed
+EVT-00150,PR-2026-0045,Library,Office Supplies,Purchase Request,2026-03-03 16:05:00,Submitted,
+EVT-00151,PR-2026-0045,Library,Office Supplies,Approval,2026-03-04 01:57:58,Approved,
+EVT-00152,PR-2026-0133,Mechanical,Lab Equipment,Purchase Order,2026-03-04 02:47:09,Issued,
+EVT-00153,PR-2026-0160,Electronics,Lab Equipment,Purchase Order,2026-03-04 12:05:16,Issued,PO sent to vendor
+EVT-00154,PR-2026-0080,Mechanical,Lab Equipment,Invoice,2026-03-04 19:55:41,Paid,Payment processed
+EVT-00155,PR-2026-0060,Electronics,Lab Equipment,Purchase Order,2026-03-04 20:42:25,Issued,GeM portal order
+EVT-00156,PR-2026-0059,Mechanical,IT Hardware,Approval,2026-03-04 21:51:57,Approved,Budget available
+EVT-00157,PR-2026-0159,Library,Office Supplies,Invoice,2026-03-05 05:24:38,Paid,Awaiting GST match
+EVT-00158,PR-2026-0109,Administration,Maintenance,Receipt,2026-03-05 18:19:08,Received,Installed
+EVT-00159,PR-2026-0116,Library,IT Hardware,Invoice,2026-03-07 15:45:02,Paid,
+EVT-00160,PR-2026-0109,Administration,Maintenance,Invoice,,Paid,Awaiting GST match
+EVT-00161,PR-2026-0040,CSE,IT Hardware,Purchase Request,2026-03-08 16:19:00,Submitted,Three vendor quotes provided
+EVT-00162,PR-2026-0037,Electronics,IT Hardware,Purchase Request,2026-03-09 15:11:00,Submitted,Quotation attached
+EVT-00163,PR-2026-0045,Library,Office Supplies,Receipt,2026-03-10 00:45:47,Received,Delivered to department
+EVT-00164,PR-2026-0040,CSE,IT Hardware,Approval,2026-03-10 13:33:57,Approved,Finance cleared
+EVT-00165,PR-2026-0017,Electronics,Lab Equipment,Purchase Request,2026-03-10 13:54:00,Submitted,Replacement of faulty unit
+EVT-00166,PR-2026-0013,Mechanical,Lab Equipment,Purchase Request,2026-03-10 13:56:00,Submitted,Urgent - lab semester start
+EVT-00167,PR-2026-0126,Library,IT Hardware,Receipt,2026-03-10 14:57:32,Received,
+EVT-00168,PR-2026-0040,CSE,IT Hardware,Purchase Order,2026-03-11 11:08:00,Reopened,Budget head changed
+EVT-00169,PR-2026-0045,Library,Office Supplies,Invoice,2026-03-11 19:18:12,Invoiced,Payment processed
+EVT-00170,PR-2026-0126,Library,IT Hardware,Invoice,2026-03-14 09:57:54,Invoiced,Awaiting GST match
+EVT-00171,PR-2026-0040,CSE,IT Hardware,Purchase Request,2026-03-14 11:05:24,Submitted,Urgent - lab semester start
+EVT-00172,PR-2026-0112,Mechanical,Lab Equipment,Purchase Request,2026-03-14 15:32:00,Submitted,Three vendor quotes provided
+EVT-00173,PR-2026-0037,Electronics,IT Hardware,Approval,2026-03-15 03:31:55,Approved,Approved by Dean
+EVT-00174,PR-2026-0056,Electronics,Lab Equipment,Approval,2026-03-15 08:45:19,Approved,Finance cleared
+EVT-00175,PR-2026-0147,Mechanical,Lab Equipment,Purchase Request,2026-03-15 15:36:00,Submitted,Replacement of faulty unit
+EVT-00176,PR-2026-0056,Electronics,Lab Equipment,Reopened,2026-03-16 06:58:26,Reopened,Budget head changed
+EVT-00177,PR-2026-0040,CSE,IT Hardware,Approval,2026-03-16 07:08:50,Approved,
+EVT-00178,PR-2026-0042,Library,Office Supplies,Purchase Request,2026-03-16 09:23:00,Submitted,Urgent - lab semester start
+EVT-00179,PR-2026-0037,Electronics,IT Hardware,Reopened,2026-03-16 11:38:13,Reopened,Vendor changed
+EVT-00180,PR-2026-0091,CSE,Software & Licenses,Purchase Request,2026-03-16 13:10:00,Submitted,Budget code verified
+EVT-00181,PR-2026-0014,Mechanical,Maintenance,Purchase Request,2026-03-16 17:21:00,Submitted,
+EVT-00182,PR-2026-0017,Electronics,Lab Equipment,Approval,2026-03-16 18:04:56,Approved,Finance cleared
+EVT-00183,PR-2026-0040,CSE,IT Hardware,Purchase Order,2026-03-17 02:06:50,Issued,
+EVT-00184,PR-2026-0112,Mechanical,Lab Equipment,Purchase Order,2026-03-17 09:13:45,Issued,Vendor confirmed
+EVT-00185,PR-2026-0037,Electronics,IT Hardware,Purchase Request,2026-03-18 00:29:37,Submitted,Replacement of faulty unit
+EVT-00186,PR-2026-0112,Mechanical,Lab Equipment,Reopened,2026-03-18 01:32:04,Reopened,Audit query raised
+EVT-00187,PR-2026-0017,Electronics,Lab Equipment,Purchase Order,2026-03-18 08:27:58,Issued,GeM portal order
+EVT-00188,PR-2026-0149,Electronics,IT Hardware,Purchase Request,2026-03-18 12:30:00,Submitted,Quotation attached
+EVT-00189,PR-2026-0022,Library,Software & Licenses,Purchase Request,2026-03-18 16:18:00,Submitted,Quotation attached
+EVT-00190,PR-2026-0091,CSE,Software & Licenses,Approval,,Approved,Approved by Dean
+EVT-00191,PR-2026-0014,Mechanical,Maintenance,Approval,2026-03-18 19:31:39,Approved,Approved by Dean
+EVT-00192,PR-2026-0022,Library,Software & Licenses,Approval,2026-03-19 01:14:20,Approved,Finance cleared
+EVT-00193,PR-2026-0149,Electronics,IT Hardware,Purchase Order,2026-03-19 07:52:53,Issued,
+EVT-00194,PR-2026-0017,Electronics,Lab Equipment,Reopened,2026-03-19 10:33:39,Reopened,Budget head changed
+EVT-00195,PR-2026-0068,Mechanical,Lab Equipment,Purchase Request,2026-03-19 14:57:00,Submitted,
+EVT-00196,PR-2026-0013,Mechanical,Lab Equipment,Approval,2026-03-19 16:40:19,Approved,Budget available
+EVT-00197,PR-2026-0112,Mechanical,Lab Equipment,Purchase Request,2026-03-19 18:57:58,Submitted,
+EVT-00198,PR-2026-0091,CSE,Software & Licenses,Purchase Order,2026-03-19 19:38:13,Issued,Vendor confirmed
+EVT-00199,PR-2026-0022,Library,Software & Licenses,Reopened,2026-03-20 01:32:13,Reopened,Audit query raised
+EVT-00200,PR-2026-0017,Electronics,Lab Equipment,Purchase Request,2026-03-20 05:13:07,Submitted,Budget code verified
+EVT-00201,PR-2026-0164,Library,Software & Licenses,Purchase Request,2026-03-20 09:52:00,Submitted,
+EVT-00202,PR-2026-0139,CSE,Lab Equipment,Purchase Request,2026-03-20 13:16:00,Submitted,Urgent - lab semester start
+EVT-00203,PR-2026-0021,Administration,Office Supplies,Purchase Request,2026-03-20 16:22:00,Submitted,Three vendor quotes provided
+EVT-00204,PR-2026-0013,Mechanical,Lab Equipment,Purchase Order,2026-03-20 19:49:27,Issued,PO sent to vendor
+EVT-00205,PR-2026-0037,Electronics,IT Hardware,Approval,2026-03-20 19:52:45,Approved,Finance cleared
+EVT-00206,PR-2026-0021,Administration,Office Supplies,Approval,2026-03-20 22:42:09,Approved,
+EVT-00207,PR-2026-0133,Mechanical,Lab Equipment,Receipt,2026-03-21 01:14:11,Partially Received,Stock verified
+EVT-00208,PR-2026-0091,CSE,Software & Licenses,Receipt,2026-03-21 06:40:29,Partially Received,Delivered to department
+EVT-00209,PR-2026-0138,Mechanical,Lab Equipment,Purchase Request,2026-03-21 13:50:00,Submitted,Replacement of faulty unit
+EVT-00210,PR-2026-0021,Administration,Office Supplies,Reopened,2026-03-21 20:48:21,Reopened,Budget head changed
+EVT-00211,PR-2026-0022,Library,Software & Licenses,Approval,2026-03-22 01:07:44,Approved,Approved by HOD
+EVT-00212,PR-2026-0071,Mechanical,Software & Licenses,Purchase Request,2026-03-22 13:22:00,Submitted,Three vendor quotes provided
+EVT-00213,PR-2026-0021,Administration,Office Supplies,Approval,2026-03-22 13:47:42,Approved,Finance cleared
+EVT-00214,PR-2026-0148,CSE,Maintenance,Purchase Request,2026-03-22 16:05:00,Submitted,Urgent - lab semester start
+EVT-00215,PR-2026-0022,Library,Software & Licenses,Purchase Order,2026-03-22 19:57:23,Issued,
+EVT-00216,PR-2026-0091,CSE,Software & Licenses,Invoice,2026-03-23 06:05:03,Paid,Payment processed
+EVT-00217,PR-2026-0014,Mechanical,Maintenance,Purchase Order,2026-03-23 08:31:51,Issued,
+EVT-00218,PR-2026-0022,Library,Software & Licenses,Receipt,2026-03-23 10:56:02,Received,Stock verified
+EVT-00219,PR-2026-0139,CSE,Lab Equipment,Approval,2026-03-23 12:50:53,Approved,
+EVT-00220,PR-2026-0149,Electronics,IT Hardware,Approval,2026-03-24 00:57:38,Approved,Approved retroactively
+EVT-00221,PR-2026-0013,Mechanical,Lab Equipment,Reopened,N/A,Reopened,Audit query raised
+EVT-00222,PR-2026-0049,Electronics,Lab Equipment,Receipt,2026-03-24 14:32:16,Received,Stock verified
+EVT-00223,PR-2026-0021,Administration,Office Supplies,Reopened,2026-03-24 15:41:08,Reopened,Vendor changed
+EVT-00224,PR-2026-0165,Administration,Maintenance,Purchase Request,2026-03-24 17:29:00,Submitted,Replacement of faulty unit
+EVT-00225,PR-2026-0139,CSE,Lab Equipment,Purchase Order,2026-03-24 22:13:10,Reopened,Specs revised by user
+EVT-00226,PR-2026-0040,CSE,IT Hardware,Receipt,2026-03-24 23:54:06,Partially Received,Delivered to department
+EVT-00227,PR-2026-0165,Administration,Maintenance,Approval,2026-03-25 07:18:23,Approved,
+EVT-00228,PR-2026-0148,CSE,Maintenance,Approval,2026-03-25 10:53:43,Approved,Approved by HOD
+EVT-00229,PR-2026-0022,Library,Software & Licenses,Invoice,2026-03-26 07:45:12,Invoiced,
+EVT-00230,PR-2026-0165,Administration,Maintenance,Purchase Order,2026-03-26 08:42:53,Issued,Rate contract used
+EVT-00231,PR-2026-0017,Electronics,Lab Equipment,Approval,2026-03-26 10:02:00,Approved,
+EVT-00232,PR-2026-0156,Electronics,IT Hardware,Purchase Request,2026-03-26 12:03:00,Submitted,
+EVT-00233,PR-2026-0071,Mechanical,Software & Licenses,Approval,2026-03-26 20:26:53,Reopened,Audit query raised
+EVT-00234,PR-2026-0158,CSE,IT Hardware,Purchase Request,2026-03-27 16:44:00,Submitted,
+EVT-00235,PR-2026-0148,CSE,Maintenance,Reopened,2026-03-27 17:17:04,Reopened,Vendor changed
+EVT-00236,PR-2026-0148,CSE,Maintenance,Purchase Request,2026-03-28 03:59:55,Submitted,Three vendor quotes provided
+EVT-00237,PR-2026-0139,CSE,Lab Equipment,Approval,,Approved,
+EVT-00238,PR-2026-0017,Electronics,Lab Equipment,Purchase Order,2026-03-28 09:01:16,Issued,Rate contract used
+EVT-00239,PR-2026-0121,CSE,Lab Equipment,Purchase Request,2026-03-28 17:13:00,Submitted,
+EVT-00240,PR-2026-0158,CSE,IT Hardware,Approval,2026-03-28 20:58:43,Approved,Approved by Dean
+EVT-00241,PR-2026-0165,Administration,Maintenance,Reopened,2026-03-28 22:41:34,Reopened,Specs revised by user
+EVT-00242,PR-2026-0139,CSE,Lab Equipment,Purchase Order,2026-03-29 01:19:17,Issued,Rate contract used
+EVT-00243,PR-2026-0148,CSE,Maintenance,Approval,2026-03-29 02:01:53,Approved,Approved by HOD
+EVT-00244,PR-2026-0071,Mechanical,Software & Licenses,Purchase Request,TBD,Submitted,Budget code verified
+EVT-00245,PR-2026-0168,Administration,Office Supplies,Purchase Request,2026-03-29 11:02:00,Submitted,Urgent - lab semester start
+EVT-00246,PR-2026-0113,Library,Maintenance,Purchase Request,2026-03-29 12:46:00,Submitted,
+EVT-00247,PR-2026-0017,Electronics,Lab Equipment,Reopened,2026-03-29 15:24:05,Reopened,Specs revised by user
+EVT-00248,PR-2026-0158,CSE,IT Hardware,Purchase Order,2026-03-29 18:53:42,Reopened,Specs revised by user
+EVT-00249,PR-2026-0168,Administration,Office Supplies,Approval,2026-03-29 20:27:37,Approved,Finance cleared
+EVT-00250,PR-2026-0113,Library,Maintenance,Approval,N/A,Approved,
+EVT-00251,PR-2026-0017,Electronics,Lab Equipment,Purchase Request,,Submitted,Urgent - lab semester start
+EVT-00252,PR-2026-0168,Administration,Office Supplies,Purchase Order,2026-03-30 15:21:42,Issued,
+EVT-00253,PR-2026-0068,Mechanical,Lab Equipment,Approval,,Reopened,Specs revised by user
+EVT-00254,PR-2026-0148,CSE,Maintenance,Reopened,2026-03-31 20:50:03,Reopened,Sent back: quotation mismatch
+EVT-00255,PR-2026-0156,Electronics,IT Hardware,Approval,2026-03-31 22:23:01,Approved,
+EVT-00256,PR-2026-0040,CSE,IT Hardware,Invoice,2026-04-01 00:53:58,Paid,
+EVT-00257,PR-2026-0113,Library,Maintenance,Reopened,2026-04-01 05:40:23,Reopened,Specs revised by user
+EVT-00258,PR-2026-0148,CSE,Maintenance,Purchase Request,,Submitted,
+EVT-00259,PR-2026-0160,Electronics,Lab Equipment,Receipt,2026-04-02 08:02:35,Partially Received,Delivered to department
+EVT-00260,PR-2026-0056,Electronics,Lab Equipment,Approval,2026-04-02 12:35:45,Approved,Approved by Dean
+EVT-00261,PR-2026-0148,CSE,Maintenance,Approval,2026-04-02 20:54:48,Approved,Approved by HOD
+EVT-00262,PR-2026-0056,Electronics,Lab Equipment,Reopened,,Reopened,Budget head changed
+EVT-00263,PR-2026-0158,CSE,IT Hardware,Approval,2026-04-02 23:34:15,Approved,
+EVT-00264,PR-2026-0160,Electronics,Lab Equipment,Invoice,2026-04-03 03:15:55,Invoiced,
+EVT-00265,PR-2026-0121,CSE,Lab Equipment,Approval,2026-04-03 09:00:19,Approved,Finance cleared
+EVT-00266,PR-2026-0075,Mechanical,Office Supplies,Purchase Request,2026-04-03 09:54:00,Submitted,Replacement of faulty unit
+EVT-00267,PR-2026-0158,CSE,IT Hardware,Purchase Order,2026-04-03 17:11:43,Reopened,Audit query raised
+EVT-00268,PR-2026-0075,Mechanical,Office Supplies,Approval,2026-04-04 02:17:55,Approved,
+EVT-00269,PR-2026-0121,CSE,Lab Equipment,Reopened,2026-04-04 06:04:12,Reopened,Sent back: quotation mismatch
+EVT-00270,PR-2026-0148,CSE,Maintenance,Purchase Order,2026-04-04 16:05:06,Issued,
+EVT-00271,PR-2026-0113,Library,Maintenance,Approval,2026-04-04 17:55:39,Approved,Finance cleared
+EVT-00272,PR-2026-0158,CSE,IT Hardware,Approval,2026-04-04 22:46:11,Approved,Approved by HOD
+EVT-00273,PR-2026-0112,Mechanical,Lab Equipment,Approval,2026-04-05 05:02:37,Approved,
+EVT-00274,PR-2026-0121,CSE,Lab Equipment,Purchase Request,,Submitted,Urgent - lab semester start
+EVT-00275,PR-2026-0071,Mechanical,Software & Licenses,Approval,2026-04-05 16:18:15,Approved,Budget available
+EVT-00276,PR-2026-0112,Mechanical,Lab Equipment,Purchase Order,2026-04-06 09:38:07,Issued,Rate contract used
+EVT-00277,PR-2026-0075,Mechanical,Office Supplies,Purchase Order,2026-04-06 13:45:29,Issued,PO sent to vendor
+EVT-00278,PR-2026-0158,CSE,IT Hardware,Purchase Order,2026-04-07 08:20:28,Issued,Vendor confirmed
+EVT-00279,PR-2026-0148,CSE,Maintenance,Invoice,2026-04-07 21:40:21,Invoiced,Awaiting GST match
+EVT-00280,PR-2026-0112,Mechanical,Lab Equipment,Reopened,2026-04-08 00:54:03,Reopened,Vendor changed
+EVT-00281,PR-2026-0039,Electronics,Maintenance,Purchase Request,2026-04-08 15:49:00,Submitted,Replacement of faulty unit
+EVT-00282,PR-2026-0139,CSE,Lab Equipment,Receipt,2026-04-08 20:14:52,Received,Delivered to department
+EVT-00283,PR-2026-0075,Mechanical,Office Supplies,Receipt,2026-04-09 06:40:33,Received,Goods received at store
+EVT-00284,PR-2026-0112,Mechanical,Lab Equipment,Purchase Request,2026-04-09 16:21:32,Submitted,Budget code verified
+EVT-00285,PR-2026-0121,CSE,Lab Equipment,Approval,2026-04-11 07:29:32,Approved,
+EVT-00286,PR-2026-0039,Electronics,Maintenance,Purchase Order,2026-04-11 07:58:33,Issued,Rate contract used
+EVT-00287,PR-2026-0071,Mechanical,Software & Licenses,Purchase Order,2026-04-11 08:54:59,Issued,PO sent to vendor
+EVT-00288,PR-2026-0121,CSE,Lab Equipment,Reopened,2026-04-11 20:24:25,Reopened,Specs revised by user
+EVT-00289,PR-2026-0071,Mechanical,Software & Licenses,Receipt,2026-04-12 06:52:51,Received,Delivered to department
+EVT-00290,PR-2026-0158,CSE,IT Hardware,Receipt,2026-04-12 09:57:16,Partially Received,Installed
+EVT-00291,PR-2026-0063,Electronics,IT Hardware,Purchase Request,,Submitted,
+EVT-00292,PR-2026-0060,Electronics,Lab Equipment,Receipt,2026-04-13 06:13:47,Partially Received,Stock verified
+EVT-00293,PR-2026-0068,Mechanical,Lab Equipment,Approval,2026-04-13 07:17:39,Reopened,Budget head changed
+EVT-00294,PR-2026-0130,Administration,Office Supplies,Purchase Request,2026-04-13 15:13:00,Submitted,
+EVT-00295,PR-2026-0139,CSE,Lab Equipment,Invoice,2026-04-13 16:17:01,Invoiced,Invoice submitted to accounts
+EVT-00296,PR-2026-0130,Administration,Office Supplies,Approval,2026-04-14 08:03:55,Reopened,Budget head changed
+EVT-00297,PR-2026-0075,Mechanical,Office Supplies,Invoice,,Invoiced,
+EVT-00298,PR-2026-0063,Electronics,IT Hardware,Approval,2026-04-14 13:34:37,Approved,Finance cleared
+EVT-00299,PR-2026-0130,Administration,Office Supplies,Approval,2026-04-15 01:16:36,Reopened,Budget head changed
+EVT-00300,PR-2026-0130,Administration,Office Supplies,Approval,2026-04-15 21:29:10,Approved,Finance cleared
+EVT-00301,PR-2026-0063,Electronics,IT Hardware,Reopened,,Reopened,Budget head changed
+EVT-00302,PR-2026-0113,Library,Maintenance,Receipt,,Received,Delivered to department
+EVT-00303,PR-2026-0136,CSE,Lab Equipment,Purchase Request,2026-04-16 10:33:00,Submitted,Budget code verified
+EVT-00304,PR-2026-0120,Library,Maintenance,Purchase Request,2026-04-17 11:42:00,Submitted,Quotation attached
+EVT-00305,PR-2026-0120,Library,Maintenance,Approval,2026-04-17 21:16:10,Approved,Approved by HOD
+EVT-00306,PR-2026-0013,Mechanical,Lab Equipment,Approval,2026-04-18 01:38:45,Approved,Approved by HOD
+EVT-00307,PR-2026-0138,Mechanical,Lab Equipment,Approval,2026-04-18 05:53:27,Reopened,Sent back: quotation mismatch
+EVT-00308,PR-2026-0124,CSE,Office Supplies,Purchase Request,2026-04-18 13:39:00,Submitted,Replacement of faulty unit
+EVT-00309,PR-2026-0068,Mechanical,Lab Equipment,Purchase Request,,Submitted,Quotation attached
+EVT-00310,PR-2026-0071,Mechanical,Software & Licenses,Invoice,2026-04-18 20:44:37,Paid,Invoice submitted to accounts
+EVT-00311,PR-2026-0158,CSE,IT Hardware,Invoice,2026-04-18 23:58:30,Paid,Invoice submitted to accounts
+EVT-00312,PR-2026-0120,Library,Maintenance,Purchase Order,2026-04-19 01:18:28,Issued,Rate contract used
+EVT-00313,PR-2026-0036,Mechanical,Lab Equipment,Purchase Request,2026-04-19 10:03:00,Submitted,Budget code verified
+EVT-00314,PR-2026-0136,CSE,Lab Equipment,Approval,2026-04-20 03:29:00,Approved,
+EVT-00315,PR-2026-0130,Administration,Office Supplies,Receipt,2026-04-20 08:31:30,Received,Stock verified
+EVT-00316,PR-2026-0014,Mechanical,Maintenance,Receipt,2026-04-20 09:52:29,Received,
+EVT-00317,PR-2026-0013,Mechanical,Lab Equipment,Purchase Order,2026-04-20 11:35:20,Issued,PO sent to vendor
+EVT-00318,PR-2026-0136,CSE,Lab Equipment,Purchase Order,2026-04-20 15:54:41,Issued,
+EVT-00319,PR-2026-0124,CSE,Office Supplies,Purchase Order,,Issued,
+EVT-00320,PR-2026-0124,CSE,Office Supplies,Approval,2026-04-20 22:16:32,Approved,Approved retroactively
+EVT-00321,PR-2026-0113,Library,Maintenance,Invoice,2026-04-21 06:10:48,Invoiced,Payment processed
+EVT-00322,PR-2026-0044,CSE,Software & Licenses,Purchase Request,2026-04-21 09:57:00,Submitted,
+EVT-00323,PR-2026-0124,CSE,Office Supplies,Invoice,,Invoiced,Payment processed
+EVT-00324,PR-2026-0044,CSE,Software & Licenses,Approval,--,Approved,Budget available
+EVT-00325,PR-2026-0014,Mechanical,Maintenance,Invoice,,Paid,Payment processed
+EVT-00326,PR-2026-0017,Electronics,Lab Equipment,Approval,2026-04-23 11:42:00,Approved,Approved by HOD
+EVT-00327,PR-2026-0112,Mechanical,Lab Equipment,Approval,2026-04-23 19:16:52,Approved,Approved by Dean
+EVT-00328,PR-2026-0056,Electronics,Lab Equipment,Approval,,Approved,Approved by Dean
+EVT-00329,PR-2026-0044,CSE,Software & Licenses,Purchase Order,2026-04-24 06:55:11,Issued,
+EVT-00330,PR-2026-0056,Electronics,Lab Equipment,Purchase Order,2026-04-24 13:16:23,Issued,PO sent to vendor
+EVT-00331,PR-2026-0044,CSE,Software & Licenses,Reopened,2026-04-25 00:47:20,Reopened,Specs revised by user
+EVT-00332,PR-2026-0017,Electronics,Lab Equipment,Purchase Order,2026-04-25 05:11:19,Issued,
+EVT-00333,PR-2026-0102,Electronics,Software & Licenses,Purchase Request,2026-04-25 17:09:00,Submitted,Quotation attached
+EVT-00334,PR-2026-0076,Mechanical,Maintenance,Purchase Request,2026-04-26 16:55:00,Submitted,Budget code verified
+EVT-00335,PR-2026-0112,Mechanical,Lab Equipment,Purchase Order,2026-04-26 17:50:50,Issued,
+EVT-00336,PR-2026-0129,Administration,Office Supplies,Purchase Request,2026-04-27 09:58:00,Submitted,Three vendor quotes provided
+EVT-00337,PR-2026-0085,Mechanical,Lab Equipment,Purchase Request,2026-04-27 16:26:00,Submitted,Quotation attached
+EVT-00338,PR-2026-0036,Mechanical,Lab Equipment,Approval,2026-04-28 04:49:42,Approved,Approved by Dean
+EVT-00339,PR-2026-0102,Electronics,Software & Licenses,Approval,pending,Approved,
+EVT-00340,PR-2026-0129,Administration,Office Supplies,Approval,2026-04-28 07:04:27,Approved,Approved by HOD
+EVT-00341,PR-2026-0034,Electronics,Maintenance,Purchase Request,2026-04-28 15:08:00,Submitted,
+EVT-00342,PR-2026-0063,Electronics,IT Hardware,Approval,2026-04-29 09:02:36,Approved,Budget available
+EVT-00343,PR-2026-0102,Electronics,Software & Licenses,Purchase Order,2026-04-29 19:34:28,Issued,PO sent to vendor
+EVT-00344,PR-2026-0138,Mechanical,Lab Equipment,Approval,2026-04-30 03:49:11,Reopened,Budget head changed
+EVT-00345,PR-2026-0044,CSE,Software & Licenses,Purchase Request,2026-04-30 10:41:47,Submitted,Quotation attached
+EVT-00346,PR-2026-0096,Administration,Maintenance,Purchase Request,2026-04-30 11:04:00,Submitted,Budget code verified
+EVT-00347,PR-2026-0036,Mechanical,Lab Equipment,Purchase Order,2026-04-30 12:09:58,Issued,
+EVT-00348,PR-2026-0096,Administration,Maintenance,Approval,2026-04-30 21:17:23,Approved,Approved by HOD
+EVT-00349,PR-2026-0138,Mechanical,Lab Equipment,Purchase Request,2026-04-30 22:20:22,Submitted,Budget code verified
+EVT-00350,PR-2026-0129,Administration,Office Supplies,Purchase Order,2026-05-01 00:42:29,Issued,Vendor confirmed
+EVT-00351,PR-2026-0102,Electronics,Software & Licenses,Reopened,2026-05-01 04:46:17,Reopened,Vendor changed
+EVT-00352,PR-2026-0036,Mechanical,Lab Equipment,Reopened,2026-05-01 10:30:10,Reopened,Audit query raised
+EVT-00353,PR-2026-0034,Electronics,Maintenance,Approval,2026-05-01 21:45:26,Approved,Approved by HOD
+EVT-00354,PR-2026-0096,Administration,Maintenance,Purchase Order,pending,Reopened,Audit query raised
+EVT-00355,PR-2026-0096,Administration,Maintenance,Approval,2026-05-02 12:31:28,Approved,Approved by HOD
+EVT-00356,PR-2026-0044,CSE,Software & Licenses,Approval,2026-05-02 23:02:24,Approved,Finance cleared
+EVT-00357,PR-2026-0036,Mechanical,Lab Equipment,Purchase Request,2026-05-03 00:15:38,Submitted,Quotation attached
+EVT-00358,PR-2026-0076,Mechanical,Maintenance,Approval,2026-05-04 07:12:54,Approved,Budget available
+EVT-00359,PR-2026-0096,Administration,Maintenance,Purchase Order,2026-05-04 08:22:28,Issued,PO sent to vendor
+EVT-00360,PR-2026-0129,Administration,Office Supplies,Receipt,2026-05-05 02:41:05,Received,Installed
+EVT-00361,PR-2026-0120,Library,Maintenance,Receipt,2026-05-05 12:25:34,Received,
+EVT-00362,PR-2026-0090,Administration,Software & Licenses,Purchase Request,2026-05-05 13:19:00,Submitted,Budget code verified
+EVT-00363,PR-2026-0034,Electronics,Maintenance,Purchase Order,2026-05-06 01:12:13,Issued,
+EVT-00364,PR-2026-0076,Mechanical,Maintenance,Purchase Order,2026-05-06 08:20:14,Issued,PO sent to vendor
+EVT-00365,PR-2026-0044,CSE,Software & Licenses,Purchase Order,2026-05-06 11:12:13,Issued,
+EVT-00366,PR-2026-0082,Electronics,Lab Equipment,Purchase Request,2026-05-06 14:12:00,Submitted,Urgent - lab semester start
+EVT-00367,PR-2026-0128,Administration,Maintenance,Purchase Request,2026-05-06 16:02:00,Submitted,
+EVT-00368,PR-2026-0068,Mechanical,Lab Equipment,Approval,2026-05-06 17:58:10,Approved,Budget available
+EVT-00369,PR-2026-0090,Administration,Software & Licenses,Approval,,Approved,Finance cleared
+EVT-00370,PR-2026-0102,Electronics,Software & Licenses,Approval,2026-05-06 20:53:30,Approved,
+EVT-00371,PR-2026-0090,Administration,Software & Licenses,Purchase Order,2026-05-07 01:47:41,Issued,Vendor confirmed
+EVT-00372,PR-2026-0068,Mechanical,Lab Equipment,Purchase Order,,Issued,GeM portal order
+EVT-00373,PR-2026-0128,Administration,Maintenance,Approval,,Approved,
+EVT-00374,PR-2026-0112,Mechanical,Lab Equipment,Receipt,2026-05-07 17:45:17,Received,Delivered to department
+EVT-00375,PR-2026-0044,CSE,Software & Licenses,Reopened,2026-05-08 04:05:51,Reopened,Sent back: quotation mismatch
+EVT-00376,PR-2026-0129,Administration,Office Supplies,Invoice,2026-05-08 04:21:40,Invoiced,Payment processed
+EVT-00377,PR-2026-0102,Electronics,Software & Licenses,Purchase Order,2026-05-08 05:50:05,Issued,Rate contract used
+EVT-00378,PR-2026-0120,Library,Maintenance,Invoice,2026-05-08 21:40:00,Paid,Payment processed
+EVT-00379,PR-2026-0044,CSE,Software & Licenses,Purchase Request,2026-05-09 06:04:01,Submitted,
+EVT-00380,PR-2026-0102,Electronics,Software & Licenses,Receipt,2026-05-09 10:33:26,Partially Received,Stock verified
+EVT-00381,PR-2026-0128,Administration,Maintenance,Purchase Order,2026-05-09 13:13:28,Issued,Rate contract used
+EVT-00382,PR-2026-0138,Mechanical,Lab Equipment,Approval,2026-05-10 09:22:10,Approved,Approved by Dean
+EVT-00383,PR-2026-0090,Administration,Software & Licenses,Reopened,,Reopened,Audit query raised
+EVT-00384,PR-2026-0044,CSE,Software & Licenses,Approval,2026-05-10 20:28:09,Approved,
+EVT-00385,PR-2026-0013,Mechanical,Lab Equipment,Receipt,2026-05-11 09:52:26,Partially Received,Stock verified
+EVT-00386,PR-2026-0090,Administration,Software & Licenses,Purchase Request,,Submitted,Quotation attached
+EVT-00387,PR-2026-0112,Mechanical,Lab Equipment,Invoice,2026-05-11 17:58:04,Invoiced,
+EVT-00388,PR-2026-0090,Administration,Software & Licenses,Approval,2026-05-11 19:18:53,Approved,Approved by Dean
+EVT-00389,PR-2026-0044,CSE,Software & Licenses,Purchase Order,2026-05-12 10:07:00,Issued,Vendor confirmed
+EVT-00390,PR-2026-0169,Administration,IT Hardware,Purchase Request,2026-05-12 11:13:00,Submitted,Urgent - lab semester start
+EVT-00391,PR-2026-0090,Administration,Software & Licenses,Purchase Order,2026-05-12 16:48:49,Issued,
+EVT-00392,PR-2026-0169,Administration,IT Hardware,Approval,2026-05-12 23:15:02,Approved,Approved by HOD
+EVT-00393,PR-2026-0096,Administration,Maintenance,Receipt,2026-05-13 04:27:10,Partially Received,Installed
+EVT-00394,PR-2026-0044,CSE,Software & Licenses,Receipt,,Partially Received,Stock verified
+EVT-00395,PR-2026-0090,Administration,Software & Licenses,Receipt,,Received,
+EVT-00396,PR-2026-0169,Administration,IT Hardware,Purchase Order,2026-05-13 11:42:26,Issued,PO sent to vendor
+EVT-00397,PR-2026-0013,Mechanical,Lab Equipment,Invoice,,Invoiced,Invoice submitted to accounts
+EVT-00398,PR-2026-0051,Administration,IT Hardware,Purchase Request,2026-05-13 17:47:00,Submitted,Replacement of faulty unit
+EVT-00399,PR-2026-0128,Administration,Maintenance,Receipt,2026-05-13 19:51:11,Received,Installed
+EVT-00400,PR-2026-0076,Mechanical,Maintenance,Receipt,2026-05-13 21:56:42,Partially Received,Goods received at store
+EVT-00401,PR-2026-0051,Administration,IT Hardware,Approval,2026-05-14 07:17:24,Approved,Approved by HOD
+EVT-00402,PR-2026-0051,Administration,IT Hardware,Purchase Order,2026-05-14 20:31:52,Issued,PO sent to vendor
+EVT-00403,PR-2026-0096,Administration,Maintenance,Invoice,2026-05-15 10:42:01,Invoiced,Awaiting GST match
+EVT-00404,PR-2026-0082,Electronics,Lab Equipment,Approval,2026-05-15 16:09:17,Approved,Approved by Dean
+EVT-00405,PR-2026-0102,Electronics,Software & Licenses,Invoice,2026-05-16 00:26:20,Invoiced,Invoice submitted to accounts
+EVT-00406,PR-2026-0028,CSE,Lab Equipment,Purchase Request,2026-05-16 13:12:00,Submitted,
+EVT-00407,PR-2026-0085,Mechanical,Lab Equipment,Approval,2026-05-16 17:47:56,Approved,
+EVT-00408,PR-2026-0082,Electronics,Lab Equipment,Purchase Order,2026-05-17 06:15:09,Issued,
+EVT-00409,PR-2026-0003,Electronics,Software & Licenses,Purchase Request,2026-05-17 09:14:00,Submitted,Urgent - lab semester start
+EVT-00410,PR-2026-0085,Mechanical,Lab Equipment,Reopened,TBD,Reopened,Sent back: quotation mismatch
+EVT-00411,PR-2026-0065,CSE,IT Hardware,Purchase Request,2026-05-19 16:16:00,Submitted,Replacement of faulty unit
+EVT-00412,PR-2026-0128,Administration,Maintenance,Invoice,2026-05-20 02:33:07,Paid,Invoice submitted to accounts
+EVT-00413,PR-2026-0004,CSE,Software & Licenses,Purchase Request,2026-05-20 17:36:00,Submitted,Replacement of faulty unit
+EVT-00414,PR-2026-0081,Mechanical,Lab Equipment,Purchase Request,,Submitted,Three vendor quotes provided
+EVT-00415,PR-2026-0027,CSE,Software & Licenses,Purchase Request,2026-05-21 11:51:00,Submitted,
+EVT-00416,PR-2026-0028,CSE,Lab Equipment,Approval,2026-05-21 16:14:20,Approved,Approved by HOD
+EVT-00417,PR-2026-0090,Administration,Software & Licenses,Invoice,,Invoiced,
+EVT-00418,PR-2026-0028,CSE,Lab Equipment,Reopened,2026-05-22 06:13:27,Reopened,Specs revised by user
+EVT-00419,PR-2026-0065,CSE,IT Hardware,Approval,2026-05-22 12:55:03,Approved,Approved by Dean
+EVT-00420,PR-2026-0003,Electronics,Software & Licenses,Approval,2026-05-23 01:02:03,Approved,Approved by Dean
+EVT-00421,PR-2026-0003,Electronics,Software & Licenses,Purchase Order,2026-05-23 10:23:24,Reopened,Audit query raised
+EVT-00422,PR-2026-0051,Administration,IT Hardware,Receipt,2026-05-23 21:06:09,Partially Received,Installed
+EVT-00423,PR-2026-0027,CSE,Software & Licenses,Approval,2026-05-24 06:27:27,Approved,
+EVT-00424,PR-2026-0028,CSE,Lab Equipment,Approval,2026-05-24 07:09:03,Approved,
+EVT-00425,PR-2026-0028,CSE,Lab Equipment,Reopened,2026-05-24 16:51:50,Reopened,Vendor changed
+EVT-00426,PR-2026-0134,CSE,IT Hardware,Purchase Request,2026-05-25 15:11:00,Submitted,Three vendor quotes provided
+EVT-00427,PR-2026-0003,Electronics,Software & Licenses,Approval,2026-05-25 21:45:26,Approved,Budget available
+EVT-00428,PR-2026-0004,CSE,Software & Licenses,Approval,2026-05-26 06:15:47,Approved,
+EVT-00429,PR-2026-0068,Mechanical,Lab Equipment,Receipt,2026-05-26 18:23:40,Partially Received,Goods received at store
+EVT-00430,PR-2026-0004,CSE,Software & Licenses,Purchase Order,2026-05-26 18:49:49,Issued,
+EVT-00431,PR-2026-0004,CSE,Software & Licenses,Reopened,2026-05-27 10:38:53,Reopened,Specs revised by user
+EVT-00432,PR-2026-0003,Electronics,Software & Licenses,Purchase Order,2026-05-27 16:28:51,Issued,PO sent to vendor
+EVT-00433,PR-2026-0003,Electronics,Software & Licenses,Receipt,2026-05-27 22:19:35,Received,
+EVT-00434,PR-2026-0052,Mechanical,Maintenance,Purchase Request,2026-05-28 09:05:00,Submitted,
+EVT-00435,PR-2026-0051,Administration,IT Hardware,Invoice,2026-05-28 13:07:04,Paid,
+EVT-00436,PR-2026-0134,CSE,IT Hardware,Approval,2026-05-28 13:30:13,Approved,Approved by Dean
+EVT-00437,PR-2026-0025,Mechanical,Maintenance,Purchase Request,2026-05-28 17:45:00,Submitted,Replacement of faulty unit
+EVT-00438,PR-2026-0134,CSE,IT Hardware,Reopened,2026-05-29 09:21:30,Reopened,Budget head changed
+EVT-00439,PR-2026-0004,CSE,Software & Licenses,Approval,2026-05-29 17:16:59,Approved,Budget available
+EVT-00440,PR-2026-0003,Electronics,Software & Licenses,Invoice,2026-05-30 00:29:41,Invoiced,
+EVT-00441,PR-2026-0169,Administration,IT Hardware,Receipt,2026-05-30 06:30:48,Partially Received,Goods received at store
+EVT-00442,PR-2026-0134,CSE,IT Hardware,Approval,2026-05-30 10:33:56,Approved,Approved by Dean
+EVT-00443,PR-2026-0151,Library,Office Supplies,Purchase Request,2026-05-30 15:20:00,Submitted,
+EVT-00444,PR-2026-0134,CSE,IT Hardware,Reopened,2026-05-30 23:34:54,Reopened,Audit query raised
+EVT-00445,PR-2026-0065,CSE,IT Hardware,Receipt,2026-05-31 05:03:17,Received,Stock verified
+EVT-00446,PR-2026-0004,CSE,Software & Licenses,Purchase Order,,Issued,GeM portal order
+EVT-00447,PR-2026-0151,Library,Office Supplies,Approval,2026-05-31 17:53:33,Approved,Finance cleared
+EVT-00448,PR-2026-0004,CSE,Software & Licenses,Reopened,2026-06-01 04:55:42,Reopened,Specs revised by user
+EVT-00449,PR-2026-0028,CSE,Lab Equipment,Approval,2026-06-01 20:42:30,Approved,Finance cleared
+EVT-00450,PR-2026-0169,Administration,IT Hardware,Invoice,2026-06-02 09:46:03,Paid,Awaiting GST match
+EVT-00451,PR-2026-0028,CSE,Lab Equipment,Purchase Order,2026-06-02 09:50:28,Issued,
+EVT-00452,PR-2026-0134,CSE,IT Hardware,Approval,2026-06-02 13:09:12,Approved,Approved by Dean
+EVT-00453,PR-2026-0081,Mechanical,Lab Equipment,Approval,2026-06-02 14:54:02,Approved,Approved by Dean
+EVT-00454,PR-2026-0004,CSE,Software & Licenses,Purchase Request,2026-06-02 15:04:38,Submitted,Three vendor quotes provided
+EVT-00455,PR-2026-0151,Library,Office Supplies,Receipt,2026-06-03 08:04:39,Received,Stock verified
+EVT-00456,PR-2026-0031,Library,IT Hardware,Purchase Request,2026-06-03 11:41:00,Submitted,
+EVT-00457,PR-2026-0064,Administration,IT Hardware,Purchase Request,2026-06-03 12:29:00,Submitted,Urgent - lab semester start
+EVT-00458,PR-2026-0025,Mechanical,Maintenance,Approval,2026-06-03 17:10:33,Approved,Approved by Dean
+EVT-00459,PR-2026-0081,Mechanical,Lab Equipment,Reopened,2026-06-03 20:39:16,Reopened,Specs revised by user
+EVT-00460,PR-2026-0052,Mechanical,Maintenance,Approval,2026-06-03 21:04:31,Approved,Budget available
+EVT-00461,PR-2026-0064,Administration,IT Hardware,Approval,,Approved,
+EVT-00462,PR-2026-0031,Library,IT Hardware,Approval,2026-06-04 05:44:41,Approved,Approved by HOD
+EVT-00463,PR-2026-0025,Mechanical,Maintenance,Purchase Order,2026-06-04 08:57:11,Issued,PO sent to vendor
+EVT-00464,PR-2026-0163,Library,IT Hardware,Purchase Request,2026-06-04 09:48:00,Submitted,Quotation attached
+EVT-00465,PR-2026-0036,Mechanical,Lab Equipment,Approval,2026-06-04 12:15:25,Approved,
+EVT-00466,PR-2026-0085,Mechanical,Lab Equipment,Approval,2026-06-04 14:11:36,Approved,Approved by HOD
+EVT-00467,PR-2026-0064,Administration,IT Hardware,Purchase Order,2026-06-04 23:59:56,Issued,Vendor confirmed
+EVT-00468,PR-2026-0136,CSE,Lab Equipment,Receipt,2026-06-05 06:20:05,Received,Stock verified
+EVT-00469,PR-2026-0163,Library,IT Hardware,Purchase Order,2026-06-05 15:41:57,Issued,Vendor confirmed
+EVT-00470,PR-2026-0004,CSE,Software & Licenses,Approval,2026-06-05 16:41:48,Approved,
+EVT-00471,PR-2026-0025,Mechanical,Maintenance,Reopened,2026-06-05 16:58:09,Reopened,Vendor changed
+EVT-00472,PR-2026-0052,Mechanical,Maintenance,Purchase Order,2026-06-06 10:26:55,Issued,Rate contract used
+EVT-00473,PR-2026-0151,Library,Office Supplies,Invoice,2026-06-06 13:32:44,Paid,
+EVT-00474,PR-2026-0163,Library,IT Hardware,Approval,2026-06-06 14:57:41,Approved,Approved retroactively
+EVT-00475,PR-2026-0085,Mechanical,Lab Equipment,Purchase Order,2026-06-07 03:10:34,Issued,
+EVT-00476,PR-2026-0004,CSE,Software & Licenses,Purchase Order,2026-06-07 08:17:08,Issued,
+EVT-00477,PR-2026-0004,CSE,Software & Licenses,Receipt,2026-06-07 18:40:35,Received,Goods received at store
+EVT-00478,PR-2026-0064,Administration,IT Hardware,Receipt,2026-06-07 19:18:17,Received,Delivered to department
+EVT-00479,PR-2026-0025,Mechanical,Maintenance,Purchase Request,2026-06-07 22:29:50,Submitted,Budget code verified
+EVT-00480,PR-2026-0135,Administration,Maintenance,Purchase Request,2026-06-08 16:54:00,Submitted,Replacement of faulty unit
+EVT-00481,PR-2026-0081,Mechanical,Lab Equipment,Purchase Request,2026-06-09 07:26:59,Submitted,Replacement of faulty unit
+EVT-00482,PR-2026-0064,Administration,IT Hardware,Invoice,2026-06-09 10:20:35,Invoiced,
+EVT-00483,PR-2026-0135,Administration,Maintenance,Approval,2026-06-10 05:31:39,Approved,Finance cleared
+EVT-00484,PR-2026-0004,CSE,Software & Licenses,Invoice,2026-06-10 09:50:35,Paid,Invoice submitted to accounts
+EVT-00485,PR-2026-0072,Mechanical,Lab Equipment,Purchase Request,,Submitted,Replacement of faulty unit
+EVT-00486,PR-2026-0031,Library,IT Hardware,Receipt,,Partially Received,Installed
+EVT-00487,PR-2026-0153,Mechanical,Lab Equipment,Purchase Request,2026-06-11 17:02:00,Submitted,Three vendor quotes provided
+EVT-00488,PR-2026-0135,Administration,Maintenance,Purchase Order,2026-06-12 20:04:53,Issued,PO sent to vendor
+EVT-00489,PR-2026-0036,Mechanical,Lab Equipment,Purchase Order,2026-06-15 08:34:57,Issued,Rate contract used
+EVT-00490,PR-2026-0031,Library,IT Hardware,Invoice,2026-06-15 11:54:55,Invoiced,
+EVT-00491,PR-2026-0103,Library,Maintenance,Purchase Request,2026-06-15 12:37:00,Submitted,Budget code verified
+EVT-00492,PR-2026-0001,Electronics,Office Supplies,Purchase Request,2026-06-15 15:50:00,Submitted,
+EVT-00493,PR-2026-0025,Mechanical,Maintenance,Approval,2026-06-15 22:29:45,Approved,Budget available
+EVT-00494,PR-2026-0001,Electronics,Office Supplies,Approval,2026-06-16 04:55:54,Approved,Approved by HOD
+EVT-00495,PR-2026-0103,Library,Maintenance,Approval,2026-06-16 07:41:11,Approved,Approved by HOD
+EVT-00496,PR-2026-0001,Electronics,Office Supplies,Receipt,2026-06-18 01:29:33,Received,Delivered to department
+EVT-00497,PR-2026-0135,Administration,Maintenance,Receipt,2026-06-18 15:32:49,Received,Stock verified
+EVT-00498,PR-2026-0001,Electronics,Office Supplies,Invoice,2026-06-19 02:10:24,Paid,Awaiting GST match
+EVT-00499,PR-2026-0103,Library,Maintenance,Purchase Order,2026-06-19 05:51:00,Issued,GeM portal order
+EVT-00500,PR-2026-0011,Administration,Software & Licenses,Purchase Request,2026-06-19 12:50:00,Submitted,
+EVT-00501,PR-2026-0103,Library,Maintenance,Reopened,2026-06-20 01:23:35,Reopened,Sent back: quotation mismatch
+EVT-00502,PR-2026-0086,Mechanical,Lab Equipment,Purchase Request,2026-06-20 15:07:00,Submitted,
+EVT-00503,PR-2026-0011,Administration,Software & Licenses,Approval,2026-06-20 22:23:41,Approved,Budget available
+EVT-00504,PR-2026-0052,Mechanical,Maintenance,Receipt,2026-06-21 00:14:39,Received,
+EVT-00505,PR-2026-0135,Administration,Maintenance,Invoice,2026-06-21 17:40:02,Paid,Invoice submitted to accounts
+EVT-00506,PR-2026-0017,Electronics,Lab Equipment,Receipt,2026-06-21 21:23:44,Received,Stock verified
+EVT-00507,PR-2026-0163,Library,IT Hardware,Receipt,2026-06-22 02:58:04,Received,Stock verified
+EVT-00508,PR-2026-0011,Administration,Software & Licenses,Reopened,2026-06-22 06:26:10,Reopened,Specs revised by user
+EVT-00509,PR-2026-0086,Mechanical,Lab Equipment,Purchase Order,2026-06-23 06:52:22,Issued,
+EVT-00510,PR-2026-0111,Electronics,Lab Equipment,Purchase Request,pending,Submitted,
+EVT-00511,PR-2026-0011,Administration,Software & Licenses,Purchase Request,2026-06-24 02:24:54,Submitted,
+EVT-00512,PR-2026-0081,Mechanical,Lab Equipment,Approval,2026-06-24 07:32:55,Approved,Finance cleared
+EVT-00513,PR-2026-0163,Library,IT Hardware,Invoice,2026-06-24 14:36:28,Paid,Invoice submitted to accounts
+EVT-00514,PR-2026-0011,Administration,Software & Licenses,Approval,2026-06-24 17:54:57,Approved,Budget available
+EVT-00515,PR-2026-0081,Mechanical,Lab Equipment,Purchase Order,2026-06-25 02:01:06,Issued,PO sent to vendor
+EVT-00516,PR-2026-0017,Electronics,Lab Equipment,Invoice,2026-06-25 04:19:23,Invoiced,Invoice submitted to accounts
+EVT-00517,PR-2026-0011,Administration,Software & Licenses,Purchase Order,2026-06-25 16:25:08,Issued,
+EVT-00518,PR-2026-0028,CSE,Lab Equipment,Receipt,2026-06-26 01:48:40,Partially Received,
+EVT-00519,PR-2026-0011,Administration,Software & Licenses,Receipt,2026-06-26 05:14:01,Received,
+EVT-00520,PR-2026-0153,Mechanical,Lab Equipment,Approval,2026-06-27 09:57:26,Approved,Budget available
+EVT-00521,PR-2026-0052,Mechanical,Maintenance,Invoice,2026-06-27 23:41:27,Paid,Awaiting GST match
+EVT-00522,PR-2026-0111,Electronics,Lab Equipment,Approval,2026-06-28 08:06:43,Approved,
+EVT-00523,PR-2026-0025,Mechanical,Maintenance,Purchase Order,,Issued,
+EVT-00524,PR-2026-0153,Mechanical,Lab Equipment,Purchase Order,2026-06-29 23:39:37,Issued,PO sent to vendor
+EVT-00525,PR-2026-0072,Mechanical,Lab Equipment,Approval,2026-07-01 07:26:47,Reopened,Vendor changed
+EVT-00526,PR-2026-0119,Electronics,Lab Equipment,Purchase Request,2026-07-01 12:21:00,Submitted,Budget code verified
+EVT-00527,PR-2026-0123,Mechanical,Lab Equipment,Purchase Request,2026-07-01 12:25:00,Submitted,Quotation attached
+EVT-00528,PR-2026-0153,Mechanical,Lab Equipment,Reopened,2026-07-02 04:19:44,Reopened,Sent back: quotation mismatch
+EVT-00529,PR-2026-0057,Electronics,IT Hardware,Purchase Request,2026-07-02 09:29:00,Submitted,Three vendor quotes provided
+EVT-00530,PR-2026-0086,Mechanical,Lab Equipment,Approval,2026-07-02 14:53:31,Approved,Approved retroactively
+EVT-00531,PR-2026-0067,Mechanical,Lab Equipment,Purchase Request,2026-07-02 16:21:00,Submitted,Replacement of faulty unit
+EVT-00532,PR-2026-0005,Administration,Maintenance,Purchase Request,2026-07-04 10:50:00,Submitted,Urgent - lab semester start
+EVT-00533,PR-2026-0152,Mechanical,Software & Licenses,Purchase Request,2026-07-05 10:36:00,Submitted,
+EVT-00534,PR-2026-0119,Electronics,Lab Equipment,Approval,2026-07-06 16:16:54,Approved,Approved by HOD
+EVT-00535,PR-2026-0117,Electronics,Maintenance,Purchase Request,2026-07-07 11:32:00,Submitted,Quotation attached
+EVT-00536,PR-2026-0119,Electronics,Lab Equipment,Purchase Order,2026-07-08 09:57:12,Issued,GeM portal order
+EVT-00537,PR-2026-0072,Mechanical,Lab Equipment,Approval,2026-07-08 19:21:15,Reopened,Sent back: quotation mismatch
+EVT-00538,PR-2026-0057,Electronics,IT Hardware,Approval,2026-07-09 16:27:02,Approved,Approved by HOD
+EVT-00539,PR-2026-0104,Library,Office Supplies,Purchase Request,2026-07-11 10:45:00,Submitted,Replacement of faulty unit
+EVT-00540,PR-2026-0085,Mechanical,Lab Equipment,Receipt,2026-07-11 11:28:01,Received,Installed
+EVT-00541,PR-2026-0081,Mechanical,Lab Equipment,Receipt,2026-07-11 20:48:48,Received,Delivered to department
+EVT-00542,PR-2026-0117,Electronics,Maintenance,Approval,2026-07-12 02:44:28,Approved,Budget available
+EVT-00543,PR-2026-0104,Library,Office Supplies,Approval,2026-07-12 05:53:26,Approved,Budget available
+EVT-00544,PR-2026-0152,Mechanical,Software & Licenses,Approval,,Approved,Approved by HOD
+EVT-00545,PR-2026-0054,Administration,Office Supplies,Purchase Request,,Submitted,Replacement of faulty unit
+EVT-00546,PR-2026-0167,Mechanical,Lab Equipment,Purchase Request,2026-07-12 17:41:00,Submitted,Replacement of faulty unit
+EVT-00547,PR-2026-0104,Library,Office Supplies,Purchase Order,2026-07-12 21:37:31,Issued,GeM portal order
+EVT-00548,PR-2026-0054,Administration,Office Supplies,Approval,2026-07-12 23:43:36,Approved,Approved by Dean
+EVT-00549,PR-2026-0123,Mechanical,Lab Equipment,Approval,,Approved,Approved by HOD
+EVT-00550,PR-2026-0117,Electronics,Maintenance,Purchase Order,2026-07-13 05:25:18,Issued,Vendor confirmed
+EVT-00551,PR-2026-0125,Administration,Maintenance,Purchase Request,2026-07-13 09:59:00,Submitted,Replacement of faulty unit
+EVT-00552,PR-2026-0137,Electronics,Office Supplies,Purchase Request,2026-07-13 13:21:00,Submitted,Budget code verified
+EVT-00553,PR-2026-0125,Administration,Maintenance,Approval,2026-07-14 02:04:59,Reopened,Vendor changed
+EVT-00554,PR-2026-0054,Administration,Office Supplies,Purchase Order,2026-07-14 15:07:08,Issued,GeM portal order
+EVT-00555,PR-2026-0007,CSE,Software & Licenses,Purchase Request,2026-07-14 15:18:00,Submitted,
+EVT-00556,PR-2026-0152,Mechanical,Software & Licenses,Purchase Order,2026-07-14 19:24:07,Issued,Rate contract used
+EVT-00557,PR-2026-0123,Mechanical,Lab Equipment,Purchase Order,2026-07-14 22:31:26,Issued,GeM portal order
+EVT-00558,PR-2026-0104,Library,Office Supplies,Receipt,2026-07-14 23:57:15,Partially Received,Installed
+EVT-00559,PR-2026-0125,Administration,Maintenance,Purchase Request,2026-07-15 02:20:57,Submitted,Urgent - lab semester start
+EVT-00560,PR-2026-0072,Mechanical,Lab Equipment,Approval,2026-07-15 04:45:10,Approved,Finance cleared
+EVT-00561,PR-2026-0152,Mechanical,Software & Licenses,Receipt,2026-07-15 06:48:28,Received,Installed
+EVT-00562,PR-2026-0081,Mechanical,Lab Equipment,Invoice,2026-07-15 06:57:08,Paid,Payment processed
+EVT-00563,PR-2026-0089,Administration,Maintenance,Purchase Request,2026-07-15 12:50:00,Submitted,Budget code verified
+EVT-00564,PR-2026-0007,CSE,Software & Licenses,Approval,2026-07-15 16:15:45,Approved,Budget available
+EVT-00565,PR-2026-0137,Electronics,Office Supplies,Approval,2026-07-15 17:26:26,Reopened,Specs revised by user
+EVT-00566,PR-2026-0125,Administration,Maintenance,Approval,pending,Approved,
+EVT-00567,PR-2026-0089,Administration,Maintenance,Approval,2026-07-15 20:04:29,Approved,Approved by Dean
+EVT-00568,PR-2026-0025,Mechanical,Maintenance,Receipt,,Partially Received,Goods received at store
+EVT-00569,PR-2026-0072,Mechanical,Lab Equipment,Purchase Order,2026-07-15 23:05:02,Issued,
+EVT-00570,PR-2026-0054,Administration,Office Supplies,Reopened,2026-07-16 01:25:02,Reopened,Vendor changed
+EVT-00571,PR-2026-0082,Electronics,Lab Equipment,Receipt,2026-07-16 07:13:10,Partially Received,Goods received at store
+EVT-00572,PR-2026-0007,CSE,Software & Licenses,Purchase Order,,Issued,Vendor confirmed
+EVT-00573,PR-2026-0152,Mechanical,Software & Licenses,Invoice,2026-07-16 15:42:06,Invoiced,Payment processed
+EVT-00574,PR-2026-0054,Administration,Office Supplies,Approval,2026-07-16 21:15:00,Approved,Approved by HOD
+EVT-00575,PR-2026-0007,CSE,Software & Licenses,Reopened,2026-07-16 23:05:26,Reopened,Specs revised by user
+EVT-00576,PR-2026-0089,Administration,Maintenance,Purchase Order,2026-07-17 00:05:59,Issued,Vendor confirmed
+EVT-00577,PR-2026-0125,Administration,Maintenance,Purchase Order,2026-07-17 06:02:35,Issued,Rate contract used
+EVT-00578,PR-2026-0007,CSE,Software & Licenses,Purchase Request,2026-07-17 17:43:04,Submitted,Three vendor quotes provided
+EVT-00579,PR-2026-0054,Administration,Office Supplies,Purchase Order,2026-07-18 13:40:36,Issued,
+EVT-00580,PR-2026-0137,Electronics,Office Supplies,Approval,2026-07-18 21:58:16,Approved,Budget available
+EVT-00581,PR-2026-0104,Library,Office Supplies,Invoice,2026-07-19 11:04:51,Paid,Invoice submitted to accounts
+EVT-00582,PR-2026-0143,CSE,IT Hardware,Purchase Request,2026-07-19 13:15:00,Submitted,
+EVT-00583,PR-2026-0137,Electronics,Office Supplies,Purchase Order,2026-07-19 18:24:19,Issued,PO sent to vendor
+EVT-00584,PR-2026-0025,Mechanical,Maintenance,Invoice,2026-07-20 00:29:08,Invoiced,Invoice submitted to accounts
+EVT-00585,PR-2026-0153,Mechanical,Lab Equipment,Approval,2026-07-20 03:23:37,Approved,Finance cleared
+EVT-00586,PR-2026-0143,CSE,IT Hardware,Approval,2026-07-20 03:38:37,Approved,Finance cleared
+EVT-00587,PR-2026-0086,Mechanical,Lab Equipment,Receipt,2026-07-21 17:05:07,Partially Received,Delivered to department
+EVT-00588,PR-2026-0057,Electronics,IT Hardware,Receipt,2026-07-21 22:39:33,Received,
+EVT-00589,PR-2026-0153,Mechanical,Lab Equipment,Purchase Order,2026-07-22 04:36:04,Issued,
+EVT-00590,PR-2026-0007,CSE,Software & Licenses,Approval,2026-07-22 05:21:12,Approved,Approved by HOD
+EVT-00591,PR-2026-0115,Library,Software & Licenses,Purchase Request,2026-07-22 16:28:00,Submitted,
+EVT-00592,PR-2026-0125,Administration,Maintenance,Receipt,2026-07-22 17:17:49,Received,
+EVT-00593,PR-2026-0007,CSE,Software & Licenses,Purchase Order,2026-07-23 02:43:51,Issued,GeM portal order
+EVT-00594,PR-2026-0115,Library,Software & Licenses,Approval,2026-07-23 09:30:05,Approved,Approved by HOD
+EVT-00595,PR-2026-0155,Administration,Office Supplies,Purchase Request,2026-07-23 12:08:00,Submitted,
+EVT-00596,PR-2026-0086,Mechanical,Lab Equipment,Invoice,2026-07-23 12:30:25,Paid,
+EVT-00597,PR-2026-0153,Mechanical,Lab Equipment,Reopened,2026-07-23 17:39:31,Reopened,Vendor changed
+EVT-00598,PR-2026-0057,Electronics,IT Hardware,Invoice,2026-07-23 20:30:40,Invoiced,Payment processed
+EVT-00599,PR-2026-0085,Mechanical,Lab Equipment,Invoice,2026-07-23 21:12:58,Invoiced,Payment processed
+EVT-00600,PR-2026-0007,CSE,Software & Licenses,Receipt,,Partially Received,
+EVT-00601,PR-2026-0155,Administration,Office Supplies,Approval,2026-07-24 08:46:33,Approved,
+EVT-00602,PR-2026-0145,Administration,Office Supplies,Purchase Request,2026-07-24 11:57:00,Submitted,
+EVT-00603,PR-2026-0155,Administration,Office Supplies,Purchase Order,,Issued,
+EVT-00604,PR-2026-0145,Administration,Office Supplies,Approval,2026-07-25 14:26:48,Approved,Budget available
+EVT-00605,PR-2026-0167,Mechanical,Lab Equipment,Approval,2026-07-25 18:33:28,Approved,Approved by HOD
+EVT-00606,PR-2026-0153,Mechanical,Lab Equipment,Purchase Request,2026-07-26 03:27:48,Submitted,Urgent - lab semester start
+EVT-00607,PR-2026-0054,Administration,Office Supplies,Receipt,2026-07-26 04:25:23,Received,Goods received at store
+EVT-00608,PR-2026-0145,Administration,Office Supplies,Purchase Order,2026-07-26 11:56:43,Issued,PO sent to vendor
+EVT-00609,PR-2026-0167,Mechanical,Lab Equipment,Purchase Order,2026-07-28 06:02:50,Reopened,Sent back: quotation mismatch
+EVT-00610,PR-2026-0089,Administration,Maintenance,Receipt,2026-07-28 10:20:31,Received,Installed
+EVT-00611,PR-2026-0125,Administration,Maintenance,Invoice,2026-07-28 20:59:23,Paid,
+EVT-00612,PR-2026-0155,Administration,Office Supplies,Receipt,2026-07-29 05:04:57,Partially Received,Installed
+EVT-00613,PR-2026-0054,Administration,Office Supplies,Invoice,2026-07-29 23:51:49,Paid,Payment processed
+EVT-00614,PR-2026-0137,Electronics,Office Supplies,Receipt,2026-07-30 05:22:45,Received,Stock verified
+EVT-00615,PR-2026-0018,Administration,IT Hardware,Purchase Request,2026-07-30 15:47:00,Submitted,Quotation attached
+EVT-00616,PR-2026-0145,Administration,Office Supplies,Receipt,2026-07-30 17:07:59,Partially Received,
+EVT-00617,PR-2026-0114,Mechanical,Lab Equipment,Purchase Request,,Submitted,Budget code verified
+EVT-00618,PR-2026-0018,Administration,IT Hardware,Approval,,Approved,Approved by HOD
+EVT-00619,PR-2026-0018,Administration,IT Hardware,Purchase Order,2026-08-01 02:43:04,Issued,
+EVT-00620,PR-2026-0038,Electronics,IT Hardware,Purchase Request,2026-08-01 10:50:00,Submitted,
+EVT-00621,PR-2026-0020,Mechanical,Maintenance,Purchase Request,2026-08-01 16:22:00,Submitted,Replacement of faulty unit
+EVT-00622,PR-2026-0067,Mechanical,Lab Equipment,Approval,2026-08-01 16:41:23,Approved,Approved by HOD
+EVT-00623,PR-2026-0067,Mechanical,Lab Equipment,Reopened,2026-08-02 09:20:46,Reopened,Audit query raised
+EVT-00624,PR-2026-0145,Administration,Office Supplies,Invoice,2026-08-02 10:17:41,Paid,
+EVT-00625,PR-2026-0038,Electronics,IT Hardware,Purchase Order,2026-08-02 21:40:37,Reopened,Audit query raised
+EVT-00626,PR-2026-0015,CSE,Lab Equipment,Purchase Request,2026-08-03 10:01:00,Submitted,Three vendor quotes provided
+EVT-00627,PR-2026-0137,Electronics,Office Supplies,Invoice,2026-08-03 17:15:47,Paid,
+EVT-00628,PR-2026-0072,Mechanical,Lab Equipment,Receipt,,Received,Stock verified
+EVT-00629,PR-2026-0101,Library,Office Supplies,Purchase Request,N/A,Submitted,
+EVT-00630,PR-2026-0020,Mechanical,Maintenance,Approval,,Approved,Approved by Dean
+EVT-00631,PR-2026-0015,CSE,Lab Equipment,Approval,2026-08-05 15:20:16,Approved,
+EVT-00632,PR-2026-0089,Administration,Maintenance,Invoice,2026-08-05 16:07:34,Invoiced,Invoice submitted to accounts
+EVT-00633,PR-2026-0015,CSE,Lab Equipment,Purchase Order,2026-08-06 03:43:41,Issued,
+EVT-00634,PR-2026-0069,Electronics,Lab Equipment,Purchase Request,2026-08-06 13:23:00,Submitted,Urgent - lab semester start
+EVT-00635,PR-2026-0101,Library,Office Supplies,Approval,2026-08-07 12:50:51,Approved,
+EVT-00636,PR-2026-0078,Administration,Software & Licenses,Purchase Request,,Submitted,
+EVT-00637,PR-2026-0101,Library,Office Supplies,Purchase Order,2026-08-08 06:20:45,Issued,
+EVT-00638,PR-2026-0167,Mechanical,Lab Equipment,Approval,2026-08-08 08:28:42,Approved,
+EVT-00639,PR-2026-0072,Mechanical,Lab Equipment,Invoice,2026-08-08 12:18:35,Invoiced,Payment processed
+EVT-00640,PR-2026-0078,Administration,Software & Licenses,Approval,2026-08-08 12:32:29,Approved,Finance cleared
+EVT-00641,PR-2026-0170,Administration,Office Supplies,Purchase Request,2026-08-09 09:36:00,Submitted,
+EVT-00642,PR-2026-0094,Mechanical,Maintenance,Purchase Request,2026-08-09 09:59:00,Submitted,Quotation attached
+EVT-00643,PR-2026-0033,Mechanical,Maintenance,Purchase Request,2026-08-09 11:12:00,Submitted,
+EVT-00644,PR-2026-0170,Administration,Office Supplies,Approval,2026-08-09 14:45:51,Approved,Finance cleared
+EVT-00645,PR-2026-0170,Administration,Office Supplies,Purchase Order,2026-08-10 07:22:11,Issued,PO sent to vendor
+EVT-00646,PR-2026-0016,Mechanical,Software & Licenses,Purchase Request,2026-08-10 11:49:00,Submitted,
+EVT-00647,PR-2026-0079,Mechanical,Maintenance,Purchase Request,2026-08-10 13:02:00,Submitted,Replacement of faulty unit
+EVT-00648,PR-2026-0167,Mechanical,Lab Equipment,Purchase Order,2026-08-10 16:53:16,Issued,PO sent to vendor
+EVT-00649,PR-2026-0101,Library,Office Supplies,Receipt,2026-08-11 15:27:54,Partially Received,Delivered to department
+EVT-00650,PR-2026-0073,Mechanical,Lab Equipment,Purchase Request,2026-08-11 17:14:00,Submitted,
+EVT-00651,PR-2026-0079,Mechanical,Maintenance,Approval,2026-08-12 01:15:46,Reopened,Sent back: quotation mismatch
+EVT-00652,PR-2026-0094,Mechanical,Maintenance,Approval,2026-08-12 19:52:07,Approved,Budget available
+EVT-00653,PR-2026-0069,Electronics,Lab Equipment,Approval,2026-08-13 13:12:25,Approved,Budget available
+EVT-00654,PR-2026-0069,Electronics,Lab Equipment,Purchase Order,2026-08-13 19:21:41,Issued,Rate contract used
+EVT-00655,PR-2026-0033,Mechanical,Maintenance,Approval,2026-08-14 16:33:23,Approved,
+EVT-00656,PR-2026-0170,Administration,Office Supplies,Receipt,,Received,Goods received at store
+EVT-00657,PR-2026-0108,CSE,IT Hardware,Purchase Request,2026-08-15 13:09:00,Submitted,Quotation attached
+EVT-00658,PR-2026-0074,Mechanical,Software & Licenses,Purchase Request,2026-08-15 15:41:00,Submitted,Replacement of faulty unit
+EVT-00659,PR-2026-0020,Mechanical,Maintenance,Purchase Order,2026-08-16 09:57:45,Issued,
+EVT-00660,PR-2026-0020,Mechanical,Maintenance,Reopened,2026-08-17 04:27:33,Reopened,Specs revised by user
+EVT-00661,PR-2026-0020,Mechanical,Maintenance,Purchase Request,2026-08-17 19:38:12,Submitted,
+EVT-00662,PR-2026-0114,Mechanical,Lab Equipment,Approval,2026-08-17 20:16:51,Approved,Finance cleared
+EVT-00663,PR-2026-0170,Administration,Office Supplies,Invoice,,Invoiced,
+EVT-00664,PR-2026-0016,Mechanical,Software & Licenses,Approval,2026-08-18 09:56:18,Approved,Finance cleared
+EVT-00665,PR-2026-0047,Administration,Office Supplies,Purchase Request,2026-08-18 12:53:00,Submitted,Three vendor quotes provided
+EVT-00666,PR-2026-0114,Mechanical,Lab Equipment,Reopened,2026-08-18 13:14:21,Reopened,Audit query raised
+EVT-00667,PR-2026-0047,Administration,Office Supplies,Approval,2026-08-18 17:47:03,Approved,Budget available
+EVT-00668,PR-2026-0153,Mechanical,Lab Equipment,Approval,2026-08-18 22:04:23,Approved,
+EVT-00669,PR-2026-0047,Administration,Office Supplies,Purchase Order,2026-08-19 04:40:18,Issued,GeM portal order
+EVT-00670,PR-2026-0142,Administration,Office Supplies,Purchase Request,2026-08-19 12:52:00,Submitted,Replacement of faulty unit
+EVT-00671,PR-2026-0032,Library,Software & Licenses,Purchase Request,2026-08-19 13:27:00,Submitted,
+EVT-00672,PR-2026-0038,Electronics,IT Hardware,Approval,2026-08-19 17:20:26,Approved,
+EVT-00673,PR-2026-0142,Administration,Office Supplies,Approval,2026-08-20 00:22:23,Approved,Budget available
+EVT-00674,PR-2026-0047,Administration,Office Supplies,Receipt,2026-08-20 06:00:31,Partially Received,Installed
+EVT-00675,PR-2026-0157,CSE,IT Hardware,Purchase Request,2026-08-20 10:49:00,Submitted,
+EVT-00676,PR-2026-0142,Administration,Office Supplies,Purchase Order,2026-08-20 16:55:55,Issued,
+EVT-00677,PR-2026-0020,Mechanical,Maintenance,Approval,2026-08-20 17:06:59,Approved,Finance cleared
+EVT-00678,PR-2026-0016,Mechanical,Software & Licenses,Purchase Order,2026-08-20 22:39:14,Issued,PO sent to vendor
+EVT-00679,PR-2026-0123,Mechanical,Lab Equipment,Receipt,2026-08-21 03:07:33,Received,Delivered to department
+EVT-00680,PR-2026-0101,Library,Office Supplies,Invoice,2026-08-21 08:47:27,Paid,Invoice submitted to accounts
+EVT-00681,PR-2026-0074,Mechanical,Software & Licenses,Approval,2026-08-21 11:30:50,Reopened,Audit query raised
+EVT-00682,PR-2026-0032,Library,Software & Licenses,Approval,2026-08-21 12:52:18,Approved,Approved by HOD
+EVT-00683,PR-2026-0038,Electronics,IT Hardware,Purchase Order,2026-08-21 15:25:10,Reopened,Specs revised by user
+EVT-00684,PR-2026-0153,Mechanical,Lab Equipment,Purchase Order,2026-08-22 00:49:14,Issued,Rate contract used
+EVT-00685,PR-2026-0032,Library,Software & Licenses,Purchase Order,2026-08-22 02:39:57,Issued,Vendor confirmed
+EVT-00686,PR-2026-0067,Mechanical,Lab Equipment,Approval,2026-08-22 08:36:22,Approved,Approved by Dean
+EVT-00687,PR-2026-0108,CSE,IT Hardware,Approval,2026-08-22 14:37:16,Approved,Approved by Dean
+EVT-00688,PR-2026-0020,Mechanical,Maintenance,Purchase Order,2026-08-22 21:04:35,Issued,Rate contract used
+EVT-00689,PR-2026-0038,Electronics,IT Hardware,Purchase Request,2026-08-23 12:24:30,Submitted,
+EVT-00690,PR-2026-0157,CSE,IT Hardware,Approval,2026-08-23 13:32:48,Approved,
+EVT-00691,PR-2026-0108,CSE,IT Hardware,Purchase Order,2026-08-23 17:30:39,Reopened,Sent back: quotation mismatch
+EVT-00692,PR-2026-0142,Administration,Office Supplies,Receipt,2026-08-24 23:58:04,Received,
+EVT-00693,PR-2026-0047,Administration,Office Supplies,Invoice,2026-08-25 02:51:59,Invoiced,
+EVT-00694,PR-2026-0020,Mechanical,Maintenance,Reopened,2026-08-25 03:05:05,Reopened,Budget head changed
+EVT-00695,PR-2026-0108,CSE,IT Hardware,Purchase Request,2026-08-25 04:01:56,Submitted,Urgent - lab semester start
+EVT-00696,PR-2026-0015,CSE,Lab Equipment,Receipt,2026-08-25 04:35:12,Partially Received,Goods received at store
+EVT-00697,PR-2026-0157,CSE,IT Hardware,Reopened,2026-08-26 05:04:34,Reopened,Audit query raised
+EVT-00698,PR-2026-0067,Mechanical,Lab Equipment,Purchase Order,2026-08-26 10:28:31,Issued,GeM portal order
+EVT-00699,PR-2026-0157,CSE,IT Hardware,Approval,2026-08-27 05:34:54,Approved,Approved by HOD
+EVT-00700,PR-2026-0087,CSE,IT Hardware,Purchase Request,,Submitted,
+EVT-00701,PR-2026-0142,Administration,Office Supplies,Invoice,2026-08-27 19:13:36,Paid,Awaiting GST match
+EVT-00702,PR-2026-0079,Mechanical,Maintenance,Approval,2026-08-28 02:55:36,Reopened,Budget head changed
+EVT-00703,PR-2026-0038,Electronics,IT Hardware,Approval,2026-08-28 18:16:39,Approved,
+EVT-00704,PR-2026-0087,CSE,IT Hardware,Approval,2026-08-28 23:48:11,Approved,Finance cleared
+EVT-00705,PR-2026-0114,Mechanical,Lab Equipment,Approval,2026-08-29 13:33:37,Approved,Finance cleared
+EVT-00706,PR-2026-0066,CSE,Office Supplies,Purchase Request,2026-08-29 14:38:00,Submitted,
+EVT-00707,PR-2026-0157,CSE,IT Hardware,Reopened,2026-08-29 16:11:23,Reopened,Sent back: quotation mismatch
+EVT-00708,PR-2026-0087,CSE,IT Hardware,Purchase Order,2026-08-29 20:31:02,Issued,PO sent to vendor
+EVT-00709,PR-2026-0108,CSE,IT Hardware,Approval,2026-08-29 20:32:08,Approved,Approved by HOD
+EVT-00710,PR-2026-0066,CSE,Office Supplies,Approval,2026-08-30 00:34:04,Approved,Budget available
+EVT-00711,PR-2026-0015,CSE,Lab Equipment,Invoice,2026-08-30 02:59:30,Invoiced,
+EVT-00712,PR-2026-0079,Mechanical,Maintenance,Approval,2026-08-31 07:00:38,Approved,
+EVT-00713,PR-2026-0083,Mechanical,Office Supplies,Purchase Request,2026-08-31 10:39:00,Submitted,
+EVT-00714,PR-2026-0108,CSE,IT Hardware,Purchase Order,2026-08-31 12:16:13,Reopened,Specs revised by user
+EVT-00715,PR-2026-0114,Mechanical,Lab Equipment,Reopened,2026-08-31 13:29:34,Reopened,Budget head changed
+EVT-00716,PR-2026-0157,CSE,IT Hardware,Approval,2026-08-31 17:08:43,Approved,
+EVT-00717,PR-2026-0066,CSE,Office Supplies,Purchase Order,2026-08-31 18:29:36,Issued,PO sent to vendor
+EVT-00718,PR-2026-0038,Electronics,IT Hardware,Purchase Order,2026-09-01 06:57:31,Issued,PO sent to vendor
+EVT-00719,PR-2026-0123,Mechanical,Lab Equipment,Invoice,2026-09-02 02:46:16,Paid,
+EVT-00720,PR-2026-0108,CSE,IT Hardware,Approval,2026-09-02 04:53:27,Approved,Approved by HOD
+EVT-00721,PR-2026-0157,CSE,IT Hardware,Purchase Order,2026-09-02 19:38:35,Issued,Rate contract used
+EVT-00722,PR-2026-0020,Mechanical,Maintenance,Approval,2026-09-02 19:41:19,Approved,Approved by Dean
+EVT-00723,PR-2026-0074,Mechanical,Software & Licenses,Approval,2026-09-02 23:16:46,Approved,Approved by HOD
+EVT-00724,PR-2026-0087,CSE,IT Hardware,Invoice,2026-09-03 07:14:44,Invoiced,
+EVT-00725,PR-2026-0108,CSE,IT Hardware,Purchase Order,2026-09-04 01:16:07,Issued,Rate contract used
+EVT-00726,PR-2026-0079,Mechanical,Maintenance,Purchase Order,2026-09-04 06:54:07,Issued,
+EVT-00727,PR-2026-0062,Administration,Office Supplies,Purchase Request,2026-09-04 14:21:00,Submitted,Replacement of faulty unit
+EVT-00728,PR-2026-0062,Administration,Office Supplies,Approval,,Approved,Budget available
+EVT-00729,PR-2026-0119,Electronics,Lab Equipment,Receipt,2026-09-05 07:03:17,Received,Goods received at store
+EVT-00730,PR-2026-0020,Mechanical,Maintenance,Purchase Order,2026-09-05 12:41:48,Issued,Vendor confirmed
+EVT-00731,PR-2026-0070,Administration,Maintenance,Purchase Request,2026-09-05 15:20:00,Submitted,Quotation attached
+EVT-00732,PR-2026-0062,Administration,Office Supplies,Purchase Order,2026-09-05 17:43:13,Issued,Rate contract used
+EVT-00733,PR-2026-0069,Electronics,Lab Equipment,Receipt,,Partially Received,
+EVT-00734,PR-2026-0038,Electronics,IT Hardware,Receipt,2026-09-06 08:48:03,Received,
+EVT-00735,PR-2026-0070,Administration,Maintenance,Purchase Order,2026-09-06 08:58:58,Reopened,Audit query raised
+EVT-00736,PR-2026-0041,Electronics,Software & Licenses,Purchase Request,2026-09-06 14:07:00,Submitted,Budget code verified
+EVT-00737,PR-2026-0070,Administration,Maintenance,Approval,2026-09-06 22:40:28,Approved,Budget available
+EVT-00738,PR-2026-0083,Mechanical,Office Supplies,Approval,2026-09-07 01:51:49,Approved,
+EVT-00739,PR-2026-0070,Administration,Maintenance,Purchase Order,2026-09-08 03:25:55,Issued,PO sent to vendor
+EVT-00740,PR-2026-0106,Electronics,Lab Equipment,Purchase Request,2026-09-08 16:21:00,Submitted,Budget code verified
+EVT-00741,PR-2026-0093,Administration,Maintenance,Purchase Request,2026-09-08 16:36:00,Submitted,
+EVT-00742,PR-2026-0083,Mechanical,Office Supplies,Purchase Order,2026-09-08 17:09:28,Issued,Rate contract used
+EVT-00743,PR-2026-0095,CSE,Office Supplies,Purchase Request,2026-09-08 17:40:00,Submitted,
+EVT-00744,PR-2026-0020,Mechanical,Maintenance,Receipt,2026-09-09 03:56:19,Received,Installed
+EVT-00745,PR-2026-0093,Administration,Maintenance,Approval,2026-09-09 06:35:34,Approved,Finance cleared
+EVT-00746,PR-2026-0069,Electronics,Lab Equipment,Invoice,2026-09-09 10:39:57,Invoiced,Payment processed
+EVT-00747,PR-2026-0038,Electronics,IT Hardware,Invoice,2026-09-09 14:15:41,Invoiced,Invoice submitted to accounts
+EVT-00748,PR-2026-0157,CSE,IT Hardware,Receipt,2026-09-09 20:47:18,Received,Stock verified
+EVT-00749,PR-2026-0095,CSE,Office Supplies,Approval,2026-09-09 21:07:30,Approved,Approved by Dean
+EVT-00750,PR-2026-0093,Administration,Maintenance,Purchase Order,2026-09-10 01:50:46,Issued,
+EVT-00751,PR-2026-0108,CSE,IT Hardware,Receipt,2026-09-10 13:42:01,Partially Received,Installed
+EVT-00752,PR-2026-0157,CSE,IT Hardware,Invoice,2026-09-11 04:55:43,Invoiced,Payment processed
+EVT-00753,PR-2026-0062,Administration,Office Supplies,Receipt,2026-09-11 21:10:26,Received,
+EVT-00754,PR-2026-0066,CSE,Office Supplies,Receipt,,Received,Delivered to department
+EVT-00755,PR-2026-0024,Electronics,Software & Licenses,Purchase Request,2026-09-12 17:12:00,Submitted,Three vendor quotes provided
+EVT-00756,PR-2026-0093,Administration,Maintenance,Receipt,2026-09-12 19:19:30,Received,
+EVT-00757,PR-2026-0127,Administration,Maintenance,Purchase Request,2026-09-13 16:35:00,Submitted,Replacement of faulty unit
+EVT-00758,PR-2026-0106,Electronics,Lab Equipment,Approval,2026-09-13 17:02:07,Approved,Approved by HOD
+EVT-00759,PR-2026-0079,Mechanical,Maintenance,Receipt,2026-09-13 17:25:58,Received,Stock verified
+EVT-00760,PR-2026-0083,Mechanical,Office Supplies,Reopened,2026-09-13 18:44:08,Reopened,Vendor changed
+EVT-00761,PR-2026-0095,CSE,Office Supplies,Purchase Order,2026-09-13 21:49:28,Reopened,Budget head changed
+EVT-00762,PR-2026-0127,Administration,Maintenance,Approval,2026-09-14 00:25:57,Approved,Budget available
+EVT-00763,PR-2026-0106,Electronics,Lab Equipment,Reopened,2026-09-14 09:09:20,Reopened,Budget head changed
+EVT-00764,PR-2026-0062,Administration,Office Supplies,Invoice,2026-09-14 10:08:58,Paid,
+EVT-00765,PR-2026-0055,Mechanical,Lab Equipment,Purchase Request,2026-09-14 11:18:00,Submitted,Urgent - lab semester start
+EVT-00766,PR-2026-0127,Administration,Maintenance,Reopened,2026-09-14 11:48:40,Reopened,Sent back: quotation mismatch
+EVT-00767,PR-2026-0166,Administration,Software & Licenses,Purchase Request,2026-09-14 13:16:00,Submitted,
+EVT-00768,PR-2026-0095,CSE,Office Supplies,Approval,,Approved,Budget available
+EVT-00769,PR-2026-0024,Electronics,Software & Licenses,Approval,2026-09-15 04:17:41,Approved,Finance cleared
+EVT-00770,PR-2026-0166,Administration,Software & Licenses,Approval,2026-09-15 06:57:20,Approved,Budget available
+EVT-00771,PR-2026-0119,Electronics,Lab Equipment,Invoice,2026-09-15 11:10:18,Invoiced,Payment processed
+EVT-00772,PR-2026-0093,Administration,Maintenance,Invoice,2026-09-15 13:10:09,Invoiced,Invoice submitted to accounts
+EVT-00773,PR-2026-0024,Electronics,Software & Licenses,Purchase Order,,Issued,Rate contract used
+EVT-00774,PR-2026-0114,Mechanical,Lab Equipment,Approval,2026-09-15 16:31:29,Approved,
+EVT-00775,PR-2026-0066,CSE,Office Supplies,Invoice,2026-09-15 21:59:44,Invoiced,
+EVT-00776,PR-2026-0024,Electronics,Software & Licenses,Receipt,2026-09-16 02:44:44,Received,Delivered to department
+EVT-00777,PR-2026-0083,Mechanical,Office Supplies,Approval,2026-09-16 03:04:14,Approved,Approved by Dean
+EVT-00778,PR-2026-0166,Administration,Software & Licenses,Purchase Order,,Issued,PO sent to vendor
+EVT-00779,PR-2026-0006,CSE,IT Hardware,Purchase Request,2026-09-16 12:06:00,Submitted,Quotation attached
+EVT-00780,PR-2026-0095,CSE,Office Supplies,Purchase Order,2026-09-16 17:03:54,Issued,
+EVT-00781,PR-2026-0166,Administration,Software & Licenses,Reopened,2026-09-16 21:25:06,Reopened,Vendor changed
+EVT-00782,PR-2026-0006,CSE,IT Hardware,Approval,2026-09-17 07:20:00,Approved,Budget available
+EVT-00783,PR-2026-0127,Administration,Maintenance,Approval,2026-09-17 09:05:44,Approved,Approved by HOD
+EVT-00784,PR-2026-0084,CSE,Lab Equipment,Purchase Request,2026-09-17 16:41:00,Submitted,Three vendor quotes provided
+EVT-00785,PR-2026-0166,Administration,Software & Licenses,Approval,2026-09-17 18:52:21,Approved,
+EVT-00786,PR-2026-0070,Administration,Maintenance,Receipt,2026-09-18 05:19:13,Partially Received,Stock verified
+EVT-00787,PR-2026-0067,Mechanical,Lab Equipment,Receipt,2026-09-18 06:06:54,Partially Received,Installed
+EVT-00788,PR-2026-0127,Administration,Maintenance,Reopened,2026-09-18 11:51:23,Reopened,Budget head changed
+EVT-00789,PR-2026-0132,CSE,IT Hardware,Purchase Request,2026-09-18 14:19:00,Submitted,
+EVT-00790,PR-2026-0127,Administration,Maintenance,Approval,2026-09-18 21:45:44,Approved,Approved by HOD
+EVT-00791,PR-2026-0006,CSE,IT Hardware,Purchase Order,2026-09-19 03:20:29,Issued,GeM portal order
+EVT-00792,PR-2026-0153,Mechanical,Lab Equipment,Receipt,2026-09-19 06:58:01,Received,
+EVT-00793,PR-2026-0083,Mechanical,Office Supplies,Purchase Order,2026-09-19 15:27:11,Issued,
+EVT-00794,PR-2026-0166,Administration,Software & Licenses,Purchase Order,2026-09-19 21:05:25,Issued,
+EVT-00795,PR-2026-0132,CSE,IT Hardware,Approval,2026-09-20 01:55:24,Approved,Approved by Dean
+EVT-00796,PR-2026-0166,Administration,Software & Licenses,Reopened,2026-09-20 09:55:45,Reopened,Budget head changed
+EVT-00797,PR-2026-0083,Mechanical,Office Supplies,Reopened,2026-09-20 10:21:59,Reopened,Sent back: quotation mismatch
+EVT-00798,PR-2026-0127,Administration,Maintenance,Purchase Order,,Issued,Vendor confirmed
+EVT-00799,PR-2026-0146,Mechanical,Maintenance,Purchase Request,2026-09-20 17:21:00,Submitted,
+EVT-00800,PR-2026-0166,Administration,Software & Licenses,Purchase Request,2026-09-20 23:02:23,Submitted,Budget code verified
+EVT-00801,PR-2026-0106,Electronics,Lab Equipment,Approval,2026-09-20 23:33:39,Approved,Approved by HOD
+EVT-00802,PR-2026-0084,CSE,Lab Equipment,Approval,2026-09-21 05:51:29,Approved,Approved by Dean
+EVT-00803,PR-2026-0095,CSE,Office Supplies,Receipt,2026-09-21 09:22:22,Partially Received,Stock verified
+EVT-00804,PR-2026-0132,CSE,IT Hardware,Purchase Order,2026-09-21 09:53:09,Issued,
+EVT-00805,PR-2026-0067,Mechanical,Lab Equipment,Invoice,2026-09-21 10:54:50,Paid,Awaiting GST match
+EVT-00806,PR-2026-0106,Electronics,Lab Equipment,Reopened,2026-09-21 14:10:59,Reopened,Vendor changed
+EVT-00807,PR-2026-0079,Mechanical,Maintenance,Invoice,2026-09-21 18:32:09,Paid,Awaiting GST match
+EVT-00808,PR-2026-0153,Mechanical,Lab Equipment,Invoice,2026-09-21 21:34:07,Paid,Awaiting GST match
+EVT-00809,PR-2026-0084,CSE,Lab Equipment,Reopened,2026-09-22 10:34:42,Reopened,Audit query raised
+EVT-00810,PR-2026-0166,Administration,Software & Licenses,Approval,2026-09-22 12:01:08,Approved,
+EVT-00811,PR-2026-0131,Mechanical,Maintenance,Purchase Request,,Submitted,Quotation attached
+EVT-00812,PR-2026-0019,Electronics,IT Hardware,Purchase Request,2026-09-22 16:35:00,Submitted,Replacement of faulty unit
+EVT-00813,PR-2026-0166,Administration,Software & Licenses,Purchase Order,2026-09-22 23:42:29,Issued,GeM portal order
+EVT-00814,PR-2026-0095,CSE,Office Supplies,Invoice,2026-09-22 23:50:31,Invoiced,Payment processed
+EVT-00815,PR-2026-0106,Electronics,Lab Equipment,Purchase Request,2026-09-23 02:36:20,Submitted,
+EVT-00816,PR-2026-0132,CSE,IT Hardware,Receipt,,Partially Received,Stock verified
+EVT-00817,PR-2026-0166,Administration,Software & Licenses,Receipt,2026-09-23 14:33:00,Received,Installed
+EVT-00818,PR-2026-0084,CSE,Lab Equipment,Purchase Request,2026-09-23 19:54:23,Submitted,Three vendor quotes provided
+EVT-00819,PR-2026-0162,Administration,Maintenance,Purchase Request,2026-09-24 11:40:00,Submitted,Three vendor quotes provided
+EVT-00820,PR-2026-0118,Administration,Office Supplies,Purchase Request,2026-09-24 15:17:00,Submitted,
+EVT-00821,PR-2026-0035,CSE,Software & Licenses,Purchase Request,2026-09-24 17:27:00,Submitted,Urgent - lab semester start
+EVT-00822,PR-2026-0162,Administration,Maintenance,Approval,2026-09-24 19:27:52,Approved,Finance cleared
+EVT-00823,PR-2026-0118,Administration,Office Supplies,Approval,2026-09-24 23:54:29,Reopened,Audit query raised
+EVT-00824,PR-2026-0146,Mechanical,Maintenance,Approval,2026-09-25 00:02:51,Approved,
+EVT-00825,PR-2026-0118,Administration,Office Supplies,Approval,,Reopened,Sent back: quotation mismatch
+EVT-00826,PR-2026-0167,Mechanical,Lab Equipment,Receipt,2026-09-25 13:20:13,Received,Installed
+EVT-00827,PR-2026-0118,Administration,Office Supplies,Approval,2026-09-25 15:22:23,Approved,Budget available
+EVT-00828,PR-2026-0084,CSE,Lab Equipment,Approval,2026-09-25 23:37:22,Approved,
+EVT-00829,PR-2026-0019,Electronics,IT Hardware,Approval,2026-09-26 00:15:43,Approved,Finance cleared
+EVT-00830,PR-2026-0035,CSE,Software & Licenses,Approval,2026-09-26 02:53:37,Approved,Approved by Dean
+EVT-00831,PR-2026-0118,Administration,Office Supplies,Purchase Order,2026-09-26 03:47:09,Issued,
+EVT-00832,PR-2026-0035,CSE,Software & Licenses,Purchase Order,2026-09-26 09:12:48,Issued,Vendor confirmed
+EVT-00833,PR-2026-0162,Administration,Maintenance,Purchase Order,2026-09-26 10:39:41,Reopened,Vendor changed
+EVT-00834,PR-2026-0019,Electronics,IT Hardware,Purchase Order,2026-09-26 11:03:08,Issued,GeM portal order
+EVT-00835,PR-2026-0146,Mechanical,Maintenance,Purchase Order,2026-09-26 14:11:38,Issued,Vendor confirmed
+EVT-00836,PR-2026-0132,CSE,IT Hardware,Invoice,2026-09-27 02:11:19,Invoiced,Payment processed
+EVT-00837,PR-2026-0006,CSE,IT Hardware,Receipt,2026-09-27 05:05:39,Partially Received,Installed
+EVT-00838,PR-2026-0084,CSE,Lab Equipment,Purchase Order,2026-09-27 05:13:00,Issued,
+EVT-00839,PR-2026-0127,Administration,Maintenance,Receipt,2026-09-27 09:53:49,Received,Installed
+EVT-00840,PR-2026-0035,CSE,Software & Licenses,Receipt,2026-09-27 14:33:49,Received,Installed
+EVT-00841,PR-2026-0106,Electronics,Lab Equipment,Approval,2026-09-27 15:27:57,Approved,Approved by HOD
+EVT-00842,PR-2026-0162,Administration,Maintenance,Approval,2026-09-28 00:34:03,Approved,Budget available
+EVT-00843,PR-2026-0106,Electronics,Lab Equipment,Purchase Order,2026-09-28 02:31:07,Issued,Rate contract used
+EVT-00844,PR-2026-0146,Mechanical,Maintenance,Reopened,2026-09-28 03:08:03,Reopened,Sent back: quotation mismatch
+EVT-00845,PR-2026-0166,Administration,Software & Licenses,Invoice,2026-09-28 09:00:39,Paid,Invoice submitted to accounts
+EVT-00846,PR-2026-0127,Administration,Maintenance,Invoice,2026-09-28 13:17:33,Paid,
+EVT-00847,PR-2026-0141,CSE,Software & Licenses,Purchase Request,2026-09-28 14:19:00,Submitted,
+EVT-00848,PR-2026-0131,Mechanical,Maintenance,Approval,2026-09-28 17:09:53,Approved,
+EVT-00849,PR-2026-0131,Mechanical,Maintenance,Reopened,2026-09-29 12:04:33,Reopened,Vendor changed
+EVT-00850,PR-2026-0035,CSE,Software & Licenses,Invoice,2026-09-30 04:31:11,Paid,Awaiting GST match
+EVT-00851,PR-2026-0167,Mechanical,Lab Equipment,Invoice,2026-09-30 04:59:20,Paid,Awaiting GST match
+EVT-00852,PR-2026-0141,CSE,Software & Licenses,Approval,2026-09-30 09:23:56,Approved,Approved by HOD
+EVT-00853,PR-2026-0131,Mechanical,Maintenance,Purchase Request,2026-09-30 14:27:50,Submitted,Urgent - lab semester start
+EVT-00854,PR-2026-0141,CSE,Software & Licenses,Purchase Order,2026-10-01 07:20:00,Issued,Rate contract used
+EVT-00855,PR-2026-0162,Administration,Maintenance,Purchase Order,2026-10-01 17:47:03,Issued,Vendor confirmed
+EVT-00856,PR-2026-0146,Mechanical,Maintenance,Approval,2026-10-01 23:35:26,Approved,Finance cleared
+EVT-00857,PR-2026-0083,Mechanical,Office Supplies,Approval,2026-10-02 06:52:56,Approved,
+EVT-00858,PR-2026-0053,CSE,Software & Licenses,Purchase Request,,Submitted,Three vendor quotes provided
+EVT-00859,PR-2026-0006,CSE,IT Hardware,Invoice,,Paid,Awaiting GST match
+EVT-00860,PR-2026-0146,Mechanical,Maintenance,Purchase Order,2026-10-03 14:53:56,Issued,Rate contract used
+EVT-00861,PR-2026-0053,CSE,Software & Licenses,Approval,2026-10-03 19:52:15,Approved,Approved by HOD
+EVT-00862,PR-2026-0162,Administration,Maintenance,Invoice,2026-10-03 23:08:45,Paid,Payment processed
+EVT-00863,PR-2026-0083,Mechanical,Office Supplies,Purchase Order,2026-10-04 04:30:49,Issued,
+EVT-00864,PR-2026-0150,Electronics,Lab Equipment,Purchase Request,2026-10-04 11:06:00,Submitted,Budget code verified
+EVT-00865,PR-2026-0019,Electronics,IT Hardware,Receipt,2026-10-04 18:56:52,Received,Delivered to department
+EVT-00866,PR-2026-0053,CSE,Software & Licenses,Purchase Order,2026-10-05 01:38:44,Issued,
+EVT-00867,PR-2026-0092,CSE,IT Hardware,Purchase Request,2026-10-06 14:00:00,Submitted,
+EVT-00868,PR-2026-0131,Mechanical,Maintenance,Approval,,Approved,
+EVT-00869,PR-2026-0053,CSE,Software & Licenses,Receipt,2026-10-07 08:54:41,Partially Received,
+EVT-00870,PR-2026-0083,Mechanical,Office Supplies,Receipt,2026-10-08 01:47:57,Received,Installed
+EVT-00871,PR-2026-0019,Electronics,IT Hardware,Invoice,,Invoiced,Payment processed
+EVT-00872,PR-2026-0150,Electronics,Lab Equipment,Approval,2026-10-08 22:17:39,Approved,Approved by Dean
+EVT-00873,PR-2026-0150,Electronics,Lab Equipment,Purchase Order,2026-10-09 05:18:47,Issued,PO sent to vendor
+EVT-00874,PR-2026-0131,Mechanical,Maintenance,Purchase Order,2026-10-09 10:51:12,Issued,GeM portal order
+EVT-00875,PR-2026-0107,CSE,IT Hardware,Purchase Request,2026-10-09 15:19:00,Submitted,Replacement of faulty unit
+EVT-00876,PR-2026-0053,CSE,Software & Licenses,Invoice,2026-10-10 01:52:38,Invoiced,Awaiting GST match
+EVT-00877,PR-2026-0146,Mechanical,Maintenance,Receipt,2026-10-10 11:00:54,Received,Delivered to department
+EVT-00878,PR-2026-0150,Electronics,Lab Equipment,Reopened,2026-10-10 11:12:53,Reopened,Vendor changed
+EVT-00879,PR-2026-0048,Electronics,IT Hardware,Purchase Request,2026-10-10 13:22:00,Submitted,
+EVT-00880,PR-2026-0092,CSE,IT Hardware,Approval,2026-10-11 00:17:58,Approved,Budget available
+EVT-00881,PR-2026-0043,Mechanical,Software & Licenses,Purchase Request,2026-10-11 11:51:00,Submitted,Three vendor quotes provided
+EVT-00882,PR-2026-0048,Electronics,IT Hardware,Approval,2026-10-11 12:04:31,Approved,Finance cleared
+EVT-00883,PR-2026-0092,CSE,IT Hardware,Purchase Order,2026-10-11 12:08:11,Issued,GeM portal order
+EVT-00884,PR-2026-0107,CSE,IT Hardware,Approval,2026-10-11 23:53:08,Approved,Budget available
+EVT-00885,PR-2026-0055,Mechanical,Lab Equipment,Approval,2026-10-12 01:36:10,Approved,Approved by Dean
+EVT-00886,PR-2026-0150,Electronics,Lab Equipment,Purchase Request,2026-10-12 03:18:18,Submitted,Three vendor quotes provided
+EVT-00887,PR-2026-0048,Electronics,IT Hardware,Purchase Order,2026-10-12 08:46:24,Issued,
+EVT-00888,PR-2026-0107,CSE,IT Hardware,Purchase Order,2026-10-13 13:57:12,Issued,
+EVT-00889,PR-2026-0055,Mechanical,Lab Equipment,Reopened,2026-10-13 19:37:23,Reopened,Audit query raised
+EVT-00890,PR-2026-0055,Mechanical,Lab Equipment,Purchase Request,,Submitted,Replacement of faulty unit
+EVT-00891,PR-2026-0043,Mechanical,Software & Licenses,Approval,,Approved,Finance cleared
+EVT-00892,PR-2026-0048,Electronics,IT Hardware,Receipt,2026-10-18 03:11:32,Partially Received,Delivered to department
+EVT-00893,PR-2026-0043,Mechanical,Software & Licenses,Purchase Order,2026-10-20 04:15:21,Issued,GeM portal order
+EVT-00894,PR-2026-0043,Mechanical,Software & Licenses,Receipt,2026-10-20 22:41:38,Received,
+EVT-00895,PR-2026-0048,Electronics,IT Hardware,Invoice,2026-10-21 20:50:40,Paid,Invoice submitted to accounts
+EVT-00896,PR-2026-0092,CSE,IT Hardware,Receipt,2026-10-21 23:05:43,Received,Installed
+EVT-00897,PR-2026-0043,Mechanical,Software & Licenses,Invoice,2026-10-26 01:23:04,Invoiced,Awaiting GST match
+EVT-00898,PR-2026-0084,CSE,Lab Equipment,Receipt,2026-10-27 20:11:36,Received,
+EVT-00899,PR-2026-0055,Mechanical,Lab Equipment,Approval,2026-10-28 00:34:35,Approved,Approved by Dean
+EVT-00900,PR-2026-0092,CSE,IT Hardware,Invoice,2026-10-28 21:01:36,Paid,
+EVT-00901,PR-2026-0107,CSE,IT Hardware,Receipt,2026-10-29 04:44:19,Received,
+EVT-00902,PR-2026-0055,Mechanical,Lab Equipment,Reopened,2026-10-29 23:25:02,Reopened,Audit query raised
+EVT-00903,PR-2026-0150,Electronics,Lab Equipment,Approval,2026-10-30 21:27:36,Approved,
+EVT-00904,PR-2026-0150,Electronics,Lab Equipment,Purchase Order,2026-11-01 09:21:09,Issued,
+EVT-00905,PR-2026-0106,Electronics,Lab Equipment,Receipt,2026-11-03 12:47:33,Received,Delivered to department
+EVT-00906,PR-2026-0106,Electronics,Lab Equipment,Invoice,2026-11-07 12:00:39,Invoiced,Payment processed
+EVT-00907,PR-2026-0150,Electronics,Lab Equipment,Receipt,2026-11-18 23:46:54,Partially Received,Installed
+EVT-00908,PR-2026-0150,Electronics,Lab Equipment,Invoice,2026-11-24 02:04:51,Invoiced,
+EVT-00909,PR-2026-0055,Mechanical,Lab Equipment,Approval,2026-11-24 13:44:35,Approved,Finance cleared
+EVT-00910,PR-2026-0055,Mechanical,Lab Equipment,Purchase Order,2026-11-28 09:41:50,Issued,Vendor confirmed
+EVT-00911,PR-2026-0055,Mechanical,Lab Equipment,Receipt,2026-12-31 12:22:25,Received,
+EVT-00912,PR-2026-0055,Mechanical,Lab Equipment,Invoice,2027-01-08 08:04:29,Paid,Payment processed
