@@ -28,6 +28,7 @@ from __future__ import annotations
 import inspect
 import io
 import sys
+import textwrap
 from pathlib import Path
 
 import numpy as np
@@ -82,6 +83,9 @@ FLAG_COLORS = {"Missing transition": "#F87171", "Out of sequence": "#F59E0B",
 def show_chart(fig: go.Figure) -> None:
     """Render a Plotly figure full-width inside a bordered card (any Streamlit version).
     theme=None lets our own Plotly template (see apply_plotly_theme) control the colours."""
+    title = fig.layout.title.text
+    if title and "<br>" not in title and len(title) > 42:  # wrap long titles onto two lines
+        fig.update_layout(title_text="<br>".join(textwrap.wrap(title, 42)), margin_t=85)
     with st.container(border=True):
         if "width" in inspect.signature(st.plotly_chart).parameters:
             st.plotly_chart(fig, width="stretch", theme=None)
@@ -90,19 +94,34 @@ def show_chart(fig: go.Figure) -> None:
 
 
 def apply_plotly_theme() -> None:
-    """Dark, transparent Plotly template so charts blend into the dashboard cards."""
-    try:  # newer Streamlit tells us the active light/dark theme
-        dark = st.context.theme.type != "light"
-    except Exception:
-        dark = st.get_option("theme.base") != "light"
-    tpl = go.layout.Template(pio.templates["plotly_dark" if dark else "plotly_white"])
+    """
+    Dark Plotly template shared by every chart. Chart cards get a solid dark background
+    from the CSS below, so the light text stays readable whatever theme the viewer picks.
+    automargin on both axes makes Plotly grow the margin to fit long tick labels.
+    """
+    tpl = go.layout.Template(pio.templates["plotly_dark"])
     tpl.layout.update(
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
         colorway=PALETTE, margin=dict(l=20, r=20, t=60, b=20),
-        title=dict(font=dict(size=16)), legend=dict(title=dict(text="")),
-        font=dict(family="Inter, Segoe UI, Roboto, sans-serif"))
+        title=dict(font=dict(size=15), x=0, xanchor="left"),
+        font=dict(family="Inter, Segoe UI, Roboto, sans-serif", size=12),
+        xaxis=dict(automargin=True), yaxis=dict(automargin=True))
     pio.templates["procurement"] = tpl
     pio.templates.default = "procurement"
+
+
+def wrap_path(path: str, width: int = 34) -> str:
+    """Break a long 'A → B → C' path into short lines (<br>) so tick labels never clip."""
+    lines, cur = [], ""
+    for node in path.split(" → "):
+        candidate = f"{cur} → {node}" if cur else node
+        if cur and len(candidate) + 2 > width:  # +2 leaves room for the trailing arrow
+            lines.append(cur + " →")
+            cur = node
+        else:
+            cur = candidate
+    lines.append(cur)
+    return "<br>".join(lines)
 
 
 def section(title: str, caption: str = "") -> None:
@@ -476,8 +495,11 @@ def bar(df, x, y, title, y_label, percent=False, color=None):
                  hover_data={"requests": True} if "requests" in d else None,
                  labels={y: y_label})
     fig.update_traces(texttemplate="%{text:.1f}" + ("%" if percent else ""),
-                      textposition="outside")
+                      textposition="outside", cliponaxis=False)
     fig.update_layout(showlegend=False, margin=dict(t=50, b=10))
+    ymax = d[y].max()
+    if pd.notna(ymax) and ymax > 0:  # headroom so outside labels never touch the title
+        fig.update_yaxes(range=[0, ymax * 1.22])
     return fig
 
 
@@ -493,27 +515,65 @@ apply_plotly_theme()
 # (configured in .streamlit/config.toml) and stay readable if a viewer switches theme.
 st.markdown("""
 <style>
-.block-container {padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1500px;}
+/* ---- page rhythm ---------------------------------------------------------- */
+.block-container {padding-top: 2.2rem; padding-bottom: 3.5rem; max-width: 1500px;}
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {gap: 1.2rem;}
 .hero h1 {font-size: 2.05rem; font-weight: 750; letter-spacing: -0.02em; margin: 0; padding: 0;}
 .hero p {opacity: .72; margin: .3rem 0 .9rem 0; font-size: 1rem;}
 .pill {display: inline-block; padding: .2rem .75rem; margin: 0 .4rem .5rem 0; border-radius: 999px;
        font-size: .78rem; font-weight: 600; letter-spacing: .01em;
        border: 1px solid rgba(76,154,255,.5); background: rgba(76,154,255,.14); color: #8DBBFF;}
 .pill.muted {border-color: rgba(128,128,128,.35); background: rgba(128,128,128,.12); color: inherit;}
-div[data-testid="stMetric"] {background: rgba(128,128,128,.09); border: 1px solid rgba(128,128,128,.28);
-       border-radius: 12px; padding: .85rem 1rem;}
-div[data-testid="stMetricLabel"] p {font-size: .74rem; text-transform: uppercase;
-       letter-spacing: .05em; opacity: .72;}
-div[data-testid="stMetricValue"] {font-weight: 700;}
-div[data-testid="stMetricValue"] > div {white-space: normal; overflow: visible; text-overflow: clip;}
-.section {margin: 1.7rem 0 .7rem 0; padding-left: .8rem; border-left: 4px solid #4C9AFF;}
+
+/* ---- section headers ------------------------------------------------------ */
+.section {margin: 1.6rem 0 .5rem 0; padding-left: .8rem; border-left: 4px solid #4C9AFF;}
 .section h3 {margin: 0; padding: 0; font-size: 1.15rem; font-weight: 700;}
 .section p {margin: .15rem 0 0 0; opacity: .65; font-size: .88rem;}
-.kpi-label {margin: .9rem 0 .4rem 0; font-size: .76rem; font-weight: 700; letter-spacing: .08em;
+.kpi-label {margin: .6rem 0 0 0; font-size: .76rem; font-weight: 700; letter-spacing: .08em;
        text-transform: uppercase; opacity: .55;}
-button[data-baseweb="tab"] {font-size: 1rem; font-weight: 600; padding: .65rem 1.1rem;}
-div[data-testid="stTabs"] [role="tablist"] {gap: .2rem;}
-[data-testid="stVerticalBlockBorderWrapper"] {border-radius: 12px;}
+
+/* ---- metric cards: wrap instead of truncating ----------------------------- */
+/* Rows of metrics become a grid: 3 cards per row on laptops, 6 on wide screens. */
+div[data-testid="stHorizontalBlock"]:has(div[data-testid="stMetric"]) {
+    display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem;}
+@media (min-width: 1750px) {
+    div[data-testid="stHorizontalBlock"]:has(div[data-testid="stMetric"]) {
+        grid-template-columns: repeat(6, minmax(0, 1fr));}}
+@media (max-width: 640px) {
+    div[data-testid="stHorizontalBlock"]:has(div[data-testid="stMetric"]) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));}}
+div[data-testid="stHorizontalBlock"]:has(div[data-testid="stMetric"]) > div[data-testid="stColumn"] {
+    width: auto !important; min-width: 0 !important; flex: initial !important;}
+div[data-testid="stMetric"] {background: rgba(128,128,128,.09); border: 1px solid rgba(128,128,128,.28);
+       border-radius: 12px; padding: 1rem 1.15rem; min-height: 7rem; box-sizing: border-box;
+       height: 100%; overflow: visible;}
+/* Streamlit clamps metric text to one line with an ellipsis - undo that. */
+div[data-testid="stMetric"] .stMarkdownEllipsis,
+div[data-testid="stMetricLabel"] *, div[data-testid="stMetricValue"] * {
+    white-space: normal !important; overflow: visible !important; text-overflow: clip !important;
+    -webkit-line-clamp: unset !important; max-width: 100% !important;
+    overflow-wrap: break-word; word-break: normal;}
+div[data-testid="stMetricLabel"] p {font-size: .74rem; line-height: 1.35; text-transform: uppercase;
+       letter-spacing: .05em; opacity: .72; margin: 0;}
+div[data-testid="stMetricValue"] p {font-size: clamp(1.25rem, 1.05vw + .95rem, 1.7rem); font-weight: 700;
+       line-height: 1.2; margin: .15rem 0 0 0;}
+
+/* ---- tabs: roomy, never clipped; wrap to a second row on narrow screens ---- */
+[data-testid="stTabs"] {margin-top: .8rem;}
+[role="tablist"] {flex-wrap: wrap !important; overflow: visible !important; gap: .35rem .5rem;
+       border-bottom: 1px solid rgba(128,128,128,.28); padding-bottom: 0;}
+[role="tab"] {padding: .7rem 1.3rem !important; margin: 0 !important; white-space: nowrap;
+       border-bottom: 3px solid transparent; border-radius: 8px 8px 0 0; height: auto !important;}
+[role="tab"] p {font-size: 1rem !important; font-weight: 600; margin: 0;}
+[role="tab"][aria-selected="true"] {border-bottom-color: #4C9AFF; background: rgba(76,154,255,.10);}
+[role="tab"]:hover {background: rgba(128,128,128,.12);}
+.react-aria-SelectionIndicator, [data-baseweb="tab-highlight"], [data-baseweb="tab-border"] {
+       display: none !important;}                      /* we draw our own underline above */
+[data-testid="stTabPanel"], [data-baseweb="tab-panel"] {padding-top: 1.4rem !important;}
+
+/* ---- chart cards & sidebar ------------------------------------------------ */
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius: 12px; background: #131922;
+       border: 1px solid rgba(255,255,255,.10) !important;}
 section[data-testid="stSidebar"] {border-right: 1px solid rgba(128,128,128,.22);}
 section[data-testid="stSidebar"] h2 {font-size: 1.05rem; text-transform: uppercase; letter-spacing: .06em;}
 </style>
@@ -662,15 +722,21 @@ with tab_over:
                                labels={"turnaround_days": "Turnaround (days)"})
             fig.add_vline(x=sla_total, line_dash="dash", line_color="red",
                           annotation_text="SLA")
+            fig.update_layout(height=560)  # same height as the paths chart next to it
             show_chart(fig)
         else:
             st.info("No request has both a valid start and Invoice timestamp.")
     with right:
         pat = req["path_pattern"].value_counts().head(8).reset_index()
         pat.columns = ["path", "requests"]
-        fig = px.bar(pat.iloc[::-1], x="requests", y="path", orientation="h",
-                     title="Most common reconstructed paths", text="requests")
-        fig.update_layout(yaxis_title=None, margin=dict(l=10))
+        pat["label"] = pat["path"].map(wrap_path)   # multi-line labels instead of clipped ones
+        fig = px.bar(pat.iloc[::-1], x="requests", y="label", orientation="h",
+                     title="Most common reconstructed paths", text="requests",
+                     hover_name="path", hover_data={"label": False, "requests": True})
+        fig.update_yaxes(automargin=True, title=None, tickfont=dict(size=12))
+        fig.update_traces(textposition="outside", cliponaxis=False)
+        fig.update_xaxes(range=[0, pat["requests"].max() * 1.15])  # room for the value labels
+        fig.update_layout(height=560)
         show_chart(fig)
 
     rule_counts = (flags_f.groupby(["rule", "flag_type"]).size()
@@ -680,7 +746,10 @@ with tab_over:
         fig = px.bar(rule_counts, x="flags", y="rule", color="flag_type", orientation="h",
                      title="Flags by rule", text="flags", color_discrete_map=FLAG_COLORS,
                      category_orders={"flag_type": FLAG_TYPES})
-        fig.update_layout(yaxis_title=None)
+        fig.update_yaxes(automargin=True, title=None, tickfont=dict(size=12))
+        fig.update_traces(textposition="outside", cliponaxis=False)
+        fig.update_xaxes(range=[0, rule_counts["flags"].max() * 1.15])
+        fig.update_layout(height=max(320, 40 * len(rule_counts) + 120))
         show_chart(fig)
 
 # ---- Stage bottlenecks --------------------------------------------------------- #
@@ -713,10 +782,14 @@ with tab_bn:
 
         l, r = st.columns(2, gap="medium")
         with l:
-            fig = px.box(ok, x="bottleneck_group", y=dcol, points="outliers",
-                         category_orders={"bottleneck_group": GROUP_ORDER},
+            # Horizontal boxes with wrapped labels: long transition names stay fully readable
+            box = ok.assign(group=ok["bottleneck_group"].map(lambda g: wrap_path(g, 22)))
+            order = [wrap_path(g, 22) for g in GROUP_ORDER]  # listed top → bottom
+            fig = px.box(box, y="group", x=dcol, orientation="h", points="outliers",
+                         category_orders={"group": order}, hover_name="bottleneck_group",
                          title="Spread of durations", labels={dcol: ulabel.capitalize()})
-            fig.update_layout(xaxis_title=None)
+            fig.update_yaxes(automargin=True, title=None, tickfont=dict(size=11))
+            fig.update_layout(height=460)
             show_chart(fig)
         with r:
             # Which transition is the single slowest step of each request?
@@ -726,6 +799,9 @@ with tab_bn:
             share.columns = ["group", "requests"]
             fig = px.pie(share, names="group", values="requests", hole=0.45,
                          title="Where each request loses the most time")
+            fig.update_traces(texttemplate="%{percent:.0%}", textposition="outside",
+                              automargin=True)
+            fig.update_layout(height=460, legend=dict(font=dict(size=11)))
             show_chart(fig)
 
         section("Hot spots", "Median time per transition for each department or category.")
